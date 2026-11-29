@@ -2292,6 +2292,64 @@ export const papers: Paper[] = [
       { en: "The Earth is a planet, and the sun is a star.", zh: "地球是行星，太阳是恒星。" },
       { en: "A rocket carried an astronaut into space.", zh: "火箭把一名宇航员送入太空。" }
     ]
+  },
+  {
+    id: "038",
+    version: "v38",
+    date: "2026-11-29",
+    topic: "At the Dentist",
+    title: "English Daily Vocabulary: At the Dentist",
+    words: [
+      { word: "dentist", meaning: "牙医", phonetic: "/ˈdentɪst/", audioUrl: "/audio/papers/038/words/dentist.mp3" },
+      { word: "tooth", meaning: "牙齿（单数）", phonetic: "/tuːθ/", audioUrl: "/audio/papers/038/words/tooth.mp3" },
+      { word: "brush", meaning: "刷；刷子", phonetic: "/brʌʃ/", audioUrl: "/audio/papers/038/words/brush.mp3" },
+      { word: "toothpaste", meaning: "牙膏", phonetic: "/ˈtuːθpeɪst/", audioUrl: "/audio/papers/038/words/toothpaste.mp3" },
+      { word: "floss", meaning: "用牙线清洁；牙线", phonetic: "/flɔːs/", audioUrl: "/audio/papers/038/words/floss.mp3" },
+      { word: "cavity", meaning: "蛀牙；龋洞", phonetic: "/ˈkævəti/", audioUrl: "/audio/papers/038/words/cavity.mp3" },
+      { word: "checkup", meaning: "检查；体检", phonetic: "/ˈtʃekʌp/", audioUrl: "/audio/papers/038/words/checkup.mp3" },
+      { word: "gum", meaning: "牙龈", phonetic: "/ɡʌm/", audioUrl: "/audio/papers/038/words/gum.mp3" },
+      { word: "rinse", meaning: "漱；冲洗", phonetic: "/rɪns/", audioUrl: "/audio/papers/038/words/rinse.mp3" },
+      { word: "smile", meaning: "微笑；笑容", phonetic: "/smaɪl/", audioUrl: "/audio/papers/038/words/smile.mp3" }
+    ],
+    reading: "On Tuesday, Leo visited the dentist for a checkup. One tooth hurt when he ate something cold. The dentist looked at his teeth and found a small cavity. She explained that his gum was healthy, but the cavity needed treatment. Leo was worried, so she told him what she would do before she started. Afterwards, she showed him how to brush each tooth with a little toothpaste. She also taught him to floss gently between his teeth and rinse his mouth with water. Leo promised to practise every evening. When he left, he could smile again because he understood how to care for his teeth.",
+    readingAudioUrl: "/audio/papers/038/reading.mp3",
+    questions: [
+      { question: "Why did Leo visit the dentist?", answer: "For a checkup.", studentAnswer: "To buy toothpaste.", explanationEn: "The first sentence says he visited for a checkup.", explanationZh: "第一句说明 Leo 去做 checkup，而不是买牙膏。", tag: "Purpose" },
+      { question: "When did Leo's tooth hurt?", answer: "When he ate something cold.", studentAnswer: "When he brushed his teeth.", explanationEn: "Cold food caused the pain in one tooth.", explanationZh: "Leo 吃冷的东西时有一颗 tooth 会疼。", tag: "Detail" },
+      { question: "What did the dentist find?", answer: "A small cavity.", studentAnswer: "An unhealthy gum.", explanationEn: "She found a small cavity, but said his gum was healthy.", explanationZh: "发现的是小 cavity；牙龈是健康的。", tag: "Contrast" },
+      { question: "What did she teach Leo to do between his teeth?", answer: "Floss gently.", studentAnswer: "Rinse with toothpaste.", explanationEn: "Floss cleans between teeth; rinse is done with water.", explanationZh: "牙缝间要轻轻 floss；rinse 是用水漱口。", tag: "Action" },
+      { question: "Why could Leo smile when he left?", answer: "He understood how to care for his teeth.", studentAnswer: "He no longer needed to brush.", explanationEn: "He felt better because he knew how to care for his teeth.", explanationZh: "Leo 学会了照顾牙齿，所以离开时能安心 smile。", tag: "Reason" }
+    ],
+    wordStudy: [
+      { word: "tooth", collocations: ["a sore tooth", "brush each tooth", "teeth and gums"], similar: ["teeth", "gum"], note: "Tooth is singular; teeth is plural. A gum is the soft tissue around teeth." },
+      { word: "brush", collocations: ["brush your teeth", "a soft brush", "brush twice a day"], similar: ["clean", "floss"], note: "Brush cleans tooth surfaces; floss cleans the spaces between teeth." },
+      { word: "checkup", collocations: ["a dental checkup", "go for a checkup", "regular checkups"], similar: ["examination", "treatment"], note: "A checkup looks for problems; treatment fixes a problem after it is found." }
+    ],
+    blanks: [
+      { sentenceBefore: "Leo visited the", sentenceAfter: "to have his teeth examined.", answer: "dentist", studentAnswer: "tooth", explanationEn: "A dentist is the person who examines teeth.", explanationZh: "dentist 是检查牙齿的医生。" },
+      { sentenceBefore: "One", sentenceAfter: "hurt when Leo ate cold food.", answer: "tooth", studentAnswer: "gum", explanationEn: "One tooth is singular; teeth is plural.", explanationZh: "一颗牙用 tooth；多颗牙用 teeth。" },
+      { sentenceBefore: "Use a soft toothbrush to", sentenceAfter: "your teeth.", answer: "brush", studentAnswer: "rinse", explanationEn: "Brush means clean by moving a toothbrush over teeth.", explanationZh: "用牙刷清洁牙齿要用 brush。" },
+      { sentenceBefore: "Put a little", sentenceAfter: "on the toothbrush.", answer: "toothpaste", studentAnswer: "floss", explanationEn: "Toothpaste goes on a toothbrush.", explanationZh: "牙刷上挤的是 toothpaste。" },
+      { sentenceBefore: "Use dental", sentenceAfter: "to clean between your teeth.", answer: "floss", studentAnswer: "toothpaste", explanationEn: "Dental floss cleans the narrow spaces between teeth.", explanationZh: "牙缝间用 floss 清洁。" },
+      { sentenceBefore: "The dentist found a small", sentenceAfter: "in Leo's tooth.", answer: "cavity", studentAnswer: "checkup", explanationEn: "A cavity is a damaged hole in a tooth.", explanationZh: "cavity 指牙齿上的龋洞。" },
+      { sentenceBefore: "Leo went for a dental", sentenceAfter: "on Tuesday.", answer: "checkup", studentAnswer: "cavity", explanationEn: "A checkup is an examination, not a tooth problem.", explanationZh: "checkup 是检查，不是蛀牙。" },
+      { sentenceBefore: "The soft tissue around a tooth is the", sentenceAfter: ".", answer: "gum", studentAnswer: "tooth", explanationEn: "The gum surrounds the teeth.", explanationZh: "gum 是牙齿周围的牙龈。" },
+      { sentenceBefore: "After brushing, Leo used water to", sentenceAfter: "his mouth.", answer: "rinse", studentAnswer: "brush", explanationEn: "Rinse means wash with water.", explanationZh: "rinse 是用水漱口。" },
+      { sentenceBefore: "Leo gave the dentist a happy", sentenceAfter: "before leaving.", answer: "smile", studentAnswer: "checkup", explanationEn: "A smile is a happy facial expression.", explanationZh: "smile 是高兴时的笑容。" }
+    ],
+    corrections: [
+      { prompt: "Leo went to the cavity for a checkup.", answer: "Leo went to the dentist for a checkup.", studentAnswer: "Leo went to the cavity for a checkup.", explanationEn: "A dentist is a person; a cavity is a problem in a tooth.", explanationZh: "dentist 是人；cavity 是牙上的龋洞。", tag: "Confusing nouns" },
+      { prompt: "The dentist found a checkup in Leo's tooth.", answer: "The dentist found a cavity in Leo's tooth.", studentAnswer: "The dentist found a checkup in Leo's tooth.", explanationEn: "A cavity can be found during a checkup.", explanationZh: "checkup 中可能发现 cavity。", tag: "Meaning" },
+      { prompt: "Leo used toothpaste to clean between his teeth.", answer: "Leo used floss to clean between his teeth.", studentAnswer: "Leo used toothpaste to clean between his teeth.", explanationEn: "Floss is used between teeth; toothpaste goes on a brush.", explanationZh: "floss 清洁牙缝；toothpaste 涂在牙刷上。", tag: "Word choice" },
+      { prompt: "Leo brushed his mouth with water after cleaning his teeth.", answer: "Leo rinsed his mouth with water after cleaning his teeth.", studentAnswer: "Leo brushed his mouth with water after cleaning his teeth.", explanationEn: "Rinse means wash the mouth with water.", explanationZh: "用水漱口说 rinse your mouth。", tag: "Collocation" },
+      { prompt: "The dentist said Leo's gum was unhealthy.", answer: "The dentist said Leo's gum was healthy.", studentAnswer: "The dentist said Leo's gum was unhealthy.", explanationEn: "The reading says his gum was healthy; only the tooth had a cavity.", explanationZh: "原文说 gum 健康，只有牙齿有 cavity。", tag: "Reading evidence" }
+    ],
+    creativePrompt: "Use five words from today's list to explain a good daily tooth-care routine.",
+    examples: [
+      { en: "The dentist found a small cavity during my checkup.", zh: "牙医在检查时发现一处小蛀牙。" },
+      { en: "Brush your teeth with toothpaste and floss gently.", zh: "用牙膏刷牙，再轻轻使用牙线。" },
+      { en: "Rinse your mouth with water and give a big smile.", zh: "用水漱口，然后露出灿烂的笑容。" }
+    ]
   }
 ];
 

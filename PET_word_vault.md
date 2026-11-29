@@ -779,6 +779,27 @@ Worksheet route:
 
 - /papers/037
 
+### v38 - At the Dentist - 2026-11-29
+
+Paper id: 038
+
+Recorded words:
+
+1. dentist - 牙医
+2. tooth - 牙齿（单数）
+3. brush - 刷；刷子
+4. toothpaste - 牙膏
+5. floss - 用牙线清洁；牙线
+6. cavity - 蛀牙；龋洞
+7. checkup - 检查；体检
+8. gum - 牙龈
+9. rinse - 漱；冲洗
+10. smile - 微笑；笑容
+
+Worksheet route:
+
+- /papers/038
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

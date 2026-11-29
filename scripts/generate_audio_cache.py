@@ -459,6 +459,10 @@ PAPERS = {
         "reading": "On Friday evening, Ella's science club met at school to look at the night sky. Their teacher brought a telescope and showed them the moon. She explained that the moon travels around the Earth, while the Earth is a planet that travels around the sun. The sun is a star, not a planet. Inside the classroom, the children watched a short video about an astronaut travelling into space in a rocket. A diagram showed the moon's orbit around the Earth. Ella drew the diagram in her notebook and wrote down one question: why does the moon look different on some nights? The teacher promised to discuss it at their next meeting.",
         "words": ["planet", "star", "moon", "telescope", "space", "astronaut", "rocket", "orbit", "earth", "sky"],
     },
+    "038": {
+        "reading": "On Tuesday, Leo visited the dentist for a checkup. One tooth hurt when he ate something cold. The dentist looked at his teeth and found a small cavity. She explained that his gum was healthy, but the cavity needed treatment. Leo was worried, so she told him what she would do before she started. Afterwards, she showed him how to brush each tooth with a little toothpaste. She also taught him to floss gently between his teeth and rinse his mouth with water. Leo promised to practise every evening. When he left, he could smile again because he understood how to care for his teeth.",
+        "words": ["dentist", "tooth", "brush", "toothpaste", "floss", "cavity", "checkup", "gum", "rinse", "smile"],
+    },
 }
 
 
