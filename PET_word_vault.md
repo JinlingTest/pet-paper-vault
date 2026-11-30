@@ -800,6 +800,27 @@ Worksheet route:
 
 - /papers/038
 
+### v39 - At the Swimming Pool - 2026-11-30
+
+Paper id: 039
+
+Recorded words:
+
+1. pool - 游泳池
+2. swimsuit - 泳衣
+3. goggles - 泳镜
+4. instructor - 教练；指导员
+5. lane - 泳道；车道
+6. dive - 跳水；潜水
+7. float - 漂浮
+8. shallow - 浅的
+9. deep - 深的
+10. towel - 毛巾
+
+Worksheet route:
+
+- /papers/039
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

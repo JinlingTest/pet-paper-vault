@@ -463,6 +463,10 @@ PAPERS = {
         "reading": "On Tuesday, Leo visited the dentist for a checkup. One tooth hurt when he ate something cold. The dentist looked at his teeth and found a small cavity. She explained that his gum was healthy, but the cavity needed treatment. Leo was worried, so she told him what she would do before she started. Afterwards, she showed him how to brush each tooth with a little toothpaste. She also taught him to floss gently between his teeth and rinse his mouth with water. Leo promised to practise every evening. When he left, he could smile again because he understood how to care for his teeth.",
         "words": ["dentist", "tooth", "brush", "toothpaste", "floss", "cavity", "checkup", "gum", "rinse", "smile"],
     },
+    "039": {
+        "reading": "On Saturday, Nora went to the swimming pool for her first lesson. She put on her swimsuit and goggles, then met the instructor beside the shallow end. He asked the beginners to stay in one lane. First, Nora held the side of the pool and learnt to float on her back. Next, she kicked gently while the instructor walked beside her. Her friend wanted to dive from the edge, but the instructor explained that diving was only allowed in the deep end and not during this lesson. After half an hour, Nora got out, dried herself with a towel and told her friend that she felt more confident in the water.",
+        "words": ["pool", "swimsuit", "goggles", "instructor", "lane", "dive", "float", "shallow", "deep", "towel"],
+    },
 }
 
 

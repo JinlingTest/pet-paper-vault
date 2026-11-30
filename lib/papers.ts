@@ -2350,6 +2350,61 @@ export const papers: Paper[] = [
       { en: "Brush your teeth with toothpaste and floss gently.", zh: "用牙膏刷牙，再轻轻使用牙线。" },
       { en: "Rinse your mouth with water and give a big smile.", zh: "用水漱口，然后露出灿烂的笑容。" }
     ]
+  },
+  {
+    id: "039", version: "v39", date: "2026-11-30", topic: "At the Swimming Pool",
+    title: "English Daily Vocabulary: At the Swimming Pool",
+    words: [
+      { word: "pool", meaning: "游泳池", phonetic: "/puːl/", audioUrl: "/audio/papers/039/words/pool.mp3" },
+      { word: "swimsuit", meaning: "泳衣", phonetic: "/ˈswɪmsuːt/", audioUrl: "/audio/papers/039/words/swimsuit.mp3" },
+      { word: "goggles", meaning: "护目镜；泳镜", phonetic: "/ˈɡɑːɡəlz/", audioUrl: "/audio/papers/039/words/goggles.mp3" },
+      { word: "instructor", meaning: "教练；指导员", phonetic: "/ɪnˈstrʌktər/", audioUrl: "/audio/papers/039/words/instructor.mp3" },
+      { word: "lane", meaning: "泳道；车道", phonetic: "/leɪn/", audioUrl: "/audio/papers/039/words/lane.mp3" },
+      { word: "dive", meaning: "跳水；潜水", phonetic: "/daɪv/", audioUrl: "/audio/papers/039/words/dive.mp3" },
+      { word: "float", meaning: "漂浮", phonetic: "/floʊt/", audioUrl: "/audio/papers/039/words/float.mp3" },
+      { word: "shallow", meaning: "浅的", phonetic: "/ˈʃæloʊ/", audioUrl: "/audio/papers/039/words/shallow.mp3" },
+      { word: "deep", meaning: "深的", phonetic: "/diːp/", audioUrl: "/audio/papers/039/words/deep.mp3" },
+      { word: "towel", meaning: "毛巾", phonetic: "/ˈtaʊəl/", audioUrl: "/audio/papers/039/words/towel.mp3" }
+    ],
+    reading: "On Saturday, Nora went to the swimming pool for her first lesson. She put on her swimsuit and goggles, then met the instructor beside the shallow end. He asked the beginners to stay in one lane. First, Nora held the side of the pool and learnt to float on her back. Next, she kicked gently while the instructor walked beside her. Her friend wanted to dive from the edge, but the instructor explained that diving was only allowed in the deep end and not during this lesson. After half an hour, Nora got out, dried herself with a towel and told her friend that she felt more confident in the water.",
+    readingAudioUrl: "/audio/papers/039/reading.mp3",
+    questions: [
+      { question: "When did Nora go to the pool?", answer: "On Saturday.", studentAnswer: "On Sunday.", explanationEn: "The lesson took place on Saturday.", explanationZh: "材料开头说是周六。", tag: "Time" },
+      { question: "Where did Nora meet the instructor?", answer: "Beside the shallow end.", studentAnswer: "At the deep end.", explanationEn: "The beginners met beside the shallow end.", explanationZh: "初学者在 shallow end 旁见到教练。", tag: "Place" },
+      { question: "What did Nora learn first?", answer: "To float on her back.", studentAnswer: "To dive from the edge.", explanationEn: "She first held the side and learnt to float.", explanationZh: "她先扶着池边学 float，没有学跳水。", tag: "Sequence" },
+      { question: "Why could her friend not dive during the lesson?", answer: "Diving was only allowed in the deep end and not during this lesson.", studentAnswer: "The friend had forgotten goggles.", explanationEn: "The instructor explained both the place and lesson rule for diving.", explanationZh: "dive 只能在深水区进行，而且这节课不允许。", tag: "Rule" },
+      { question: "What did Nora use after getting out?", answer: "A towel.", studentAnswer: "Her goggles.", explanationEn: "She dried herself with a towel.", explanationZh: "出水后她用 towel 擦干身体。", tag: "Detail" }
+    ],
+    wordStudy: [
+      { word: "shallow", collocations: ["the shallow end", "shallow water", "a shallow pool"], similar: ["not deep", "deep"], note: "Shallow and deep are opposites; beginners practised in the shallow end." },
+      { word: "float", collocations: ["float on your back", "float in water", "learn to float"], similar: ["stay on the surface", "dive"], note: "Float means stay on the water's surface; dive means go into or under water." },
+      { word: "lane", collocations: ["a swimming lane", "stay in your lane", "the first lane"], similar: ["path", "pool"], note: "A lane is one marked section of a pool; the pool is the whole place." }
+    ],
+    blanks: [
+      { sentenceBefore: "Nora went to the swimming", sentenceAfter: "for a lesson.", answer: "pool", studentAnswer: "lane", explanationEn: "The pool is the whole place where people swim.", explanationZh: "pool 是整座游泳池；lane 只是泳道。" },
+      { sentenceBefore: "She put on her", sentenceAfter: "before entering the water.", answer: "swimsuit", studentAnswer: "towel", explanationEn: "A swimsuit is clothing worn for swimming.", explanationZh: "swimsuit 是下水穿的泳衣。" },
+      { sentenceBefore: "She wore", sentenceAfter: "to protect her eyes in the water.", answer: "goggles", studentAnswer: "swimsuit", explanationEn: "Goggles protect a swimmer's eyes.", explanationZh: "goggles 是保护眼睛的泳镜。" },
+      { sentenceBefore: "The", sentenceAfter: "taught the beginners how to swim.", answer: "instructor", studentAnswer: "pool", explanationEn: "An instructor teaches a skill.", explanationZh: "instructor 是教技能的人。" },
+      { sentenceBefore: "The beginners stayed in one swimming", sentenceAfter: ".", answer: "lane", studentAnswer: "towel", explanationEn: "A lane is a marked swimming area.", explanationZh: "lane 是划分出的泳道。" },
+      { sentenceBefore: "Do not", sentenceAfter: "into the shallow water.", answer: "dive", studentAnswer: "float", explanationEn: "Dive means enter the water headfirst or go underwater.", explanationZh: "dive 是跳入或潜入水中；浅水区不适合。" },
+      { sentenceBefore: "Nora learnt to", sentenceAfter: "on her back.", answer: "float", studentAnswer: "dive", explanationEn: "Float on your back means stay on the surface.", explanationZh: "float on your back 是仰面漂浮。" },
+      { sentenceBefore: "Beginners started at the", sentenceAfter: "end.", answer: "shallow", studentAnswer: "deep", explanationEn: "The passage places beginners at the shallow end.", explanationZh: "原文说初学者从 shallow end 开始。" },
+      { sentenceBefore: "Diving was only allowed in the", sentenceAfter: "end.", answer: "deep", studentAnswer: "shallow", explanationEn: "The deep end has deeper water than the shallow end.", explanationZh: "允许跳水的是 deep end 深水区。" },
+      { sentenceBefore: "After swimming, Nora dried herself with a", sentenceAfter: ".", answer: "towel", studentAnswer: "goggles", explanationEn: "A towel is used for drying.", explanationZh: "towel 用来擦干身体。" }
+    ],
+    corrections: [
+      { prompt: "Nora dried herself with goggles.", answer: "Nora dried herself with a towel.", studentAnswer: "Nora dried herself with goggles.", explanationEn: "A towel dries the body; goggles protect the eyes.", explanationZh: "towel 擦干身体；goggles 保护眼睛。", tag: "Word choice" },
+      { prompt: "The beginners practised in the deep end.", answer: "The beginners practised in the shallow end.", studentAnswer: "The beginners practised in the deep end.", explanationEn: "They met and practised beside the shallow end.", explanationZh: "初学者在 shallow end 练习。", tag: "Reading evidence" },
+      { prompt: "Nora learnt to dive on her back at the side.", answer: "Nora learnt to float on her back at the side.", studentAnswer: "Nora learnt to dive on her back at the side.", explanationEn: "She stayed on the surface to float, not dive.", explanationZh: "她练的是仰面 float，不是 dive。", tag: "Confusing verbs" },
+      { prompt: "The lane taught Nora how to swim.", answer: "The instructor taught Nora how to swim.", studentAnswer: "The lane taught Nora how to swim.", explanationEn: "An instructor is a person who teaches; a lane is part of the pool.", explanationZh: "教人的是 instructor；lane 是泳道。", tag: "Meaning" },
+      { prompt: "Nora wore a towel in the water to protect her eyes.", answer: "Nora wore goggles in the water to protect her eyes.", studentAnswer: "Nora wore a towel in the water to protect her eyes.", explanationEn: "Goggles protect eyes; a towel is for drying afterwards.", explanationZh: "goggles 保护眼睛；towel 留到游完擦干。", tag: "Word choice" }
+    ],
+    creativePrompt: "Use five words from today's list to describe a safe first swimming lesson.",
+    examples: [
+      { en: "The instructor asked us to stay in one lane.", zh: "教练让我们待在同一条泳道里。" },
+      { en: "I wore goggles and learnt to float in the shallow end.", zh: "我戴着泳镜，在浅水区学习漂浮。" },
+      { en: "After leaving the pool, I dried myself with a towel.", zh: "离开泳池后，我用毛巾擦干身体。" }
+    ]
   }
 ];
 
