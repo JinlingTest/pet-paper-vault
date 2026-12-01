@@ -467,6 +467,10 @@ PAPERS = {
         "reading": "On Saturday, Nora went to the swimming pool for her first lesson. She put on her swimsuit and goggles, then met the instructor beside the shallow end. He asked the beginners to stay in one lane. First, Nora held the side of the pool and learnt to float on her back. Next, she kicked gently while the instructor walked beside her. Her friend wanted to dive from the edge, but the instructor explained that diving was only allowed in the deep end and not during this lesson. After half an hour, Nora got out, dried herself with a towel and told her friend that she felt more confident in the water.",
         "words": ["pool", "swimsuit", "goggles", "instructor", "lane", "dive", "float", "shallow", "deep", "towel"],
     },
+    "040": {
+        "reading": "On Monday, Ben took his bicycle to a small workshop because the back tyre was flat. A mechanic found a puncture caused by a sharp piece of glass. She used a tool to remove the glass, repaired the tyre and filled it with air using a pump. While she worked, Ben noticed that one pedal was loose and the chain made a noise. The mechanic tightened the pedal and cleaned the chain. She also checked each wheel, the handlebar and the brakes before Ben rode away. She explained that a brake should stop the bicycle smoothly, and Ben should test it in a quiet place first. Ben thanked her and promised to check his bicycle regularly.",
+        "words": ["mechanic", "pedal", "tyre", "brake", "chain", "wheel", "pump", "puncture", "handlebar", "tool"],
+    },
 }
 
 

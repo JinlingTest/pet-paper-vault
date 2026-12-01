@@ -821,6 +821,27 @@ Worksheet route:
 
 - /papers/039
 
+### v40 - At the Bicycle Workshop - 2026-12-01
+
+Paper id: 040
+
+Recorded words:
+
+1. mechanic - 机械修理工
+2. pedal - 脚踏板；踩踏
+3. tyre - 轮胎
+4. brake - 刹车；制动
+5. chain - 链条
+6. wheel - 车轮
+7. pump - 打气筒；用泵输送
+8. puncture - 刺孔；扎破
+9. handlebar - 车把
+10. tool - 工具
+
+Worksheet route:
+
+- /papers/040
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

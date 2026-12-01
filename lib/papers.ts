@@ -2405,6 +2405,61 @@ export const papers: Paper[] = [
       { en: "I wore goggles and learnt to float in the shallow end.", zh: "我戴着泳镜，在浅水区学习漂浮。" },
       { en: "After leaving the pool, I dried myself with a towel.", zh: "离开泳池后，我用毛巾擦干身体。" }
     ]
+  },
+  {
+    id: "040", version: "v40", date: "2026-12-01", topic: "At the Bicycle Workshop",
+    title: "English Daily Vocabulary: At the Bicycle Workshop",
+    words: [
+      { word: "mechanic", meaning: "机械修理工", phonetic: "/məˈkænɪk/", audioUrl: "/audio/papers/040/words/mechanic.mp3" },
+      { word: "pedal", meaning: "脚踏板；踩踏", phonetic: "/ˈpedəl/", audioUrl: "/audio/papers/040/words/pedal.mp3" },
+      { word: "tyre", meaning: "轮胎", phonetic: "/ˈtaɪər/", audioUrl: "/audio/papers/040/words/tyre.mp3" },
+      { word: "brake", meaning: "刹车；制动", phonetic: "/breɪk/", audioUrl: "/audio/papers/040/words/brake.mp3" },
+      { word: "chain", meaning: "链条", phonetic: "/tʃeɪn/", audioUrl: "/audio/papers/040/words/chain.mp3" },
+      { word: "wheel", meaning: "车轮", phonetic: "/wiːl/", audioUrl: "/audio/papers/040/words/wheel.mp3" },
+      { word: "pump", meaning: "打气筒；用泵输送", phonetic: "/pʌmp/", audioUrl: "/audio/papers/040/words/pump.mp3" },
+      { word: "puncture", meaning: "刺孔；扎破", phonetic: "/ˈpʌŋktʃər/", audioUrl: "/audio/papers/040/words/puncture.mp3" },
+      { word: "handlebar", meaning: "车把", phonetic: "/ˈhændəlbɑːr/", audioUrl: "/audio/papers/040/words/handlebar.mp3" },
+      { word: "tool", meaning: "工具", phonetic: "/tuːl/", audioUrl: "/audio/papers/040/words/tool.mp3" }
+    ],
+    reading: "On Monday, Ben took his bicycle to a small workshop because the back tyre was flat. A mechanic found a puncture caused by a sharp piece of glass. She used a tool to remove the glass, repaired the tyre and filled it with air using a pump. While she worked, Ben noticed that one pedal was loose and the chain made a noise. The mechanic tightened the pedal and cleaned the chain. She also checked each wheel, the handlebar and the brakes before Ben rode away. She explained that a brake should stop the bicycle smoothly, and Ben should test it in a quiet place first. Ben thanked her and promised to check his bicycle regularly.",
+    readingAudioUrl: "/audio/papers/040/reading.mp3",
+    questions: [
+      { question: "Why did Ben take his bicycle to the workshop?", answer: "The back tyre was flat.", studentAnswer: "The handlebar was missing.", explanationEn: "The first sentence says the back tyre was flat.", explanationZh: "第一句指出后 tyre 瘪了。", tag: "Reason" },
+      { question: "What caused the puncture?", answer: "A sharp piece of glass.", studentAnswer: "A loose pedal.", explanationEn: "The mechanic found glass in the tyre.", explanationZh: "puncture 是尖玻璃造成的，不是 pedal。", tag: "Cause" },
+      { question: "What did the mechanic use to put air into the tyre?", answer: "A pump.", studentAnswer: "A brake.", explanationEn: "A pump puts air into a tyre.", explanationZh: "给轮胎打气用 pump。", tag: "Tool" },
+      { question: "Which two other parts needed attention?", answer: "The pedal and the chain.", studentAnswer: "The wheel and the handlebar.", explanationEn: "One pedal was loose and the chain made a noise.", explanationZh: "松动的是 pedal，发出噪声的是 chain。", tag: "Detail" },
+      { question: "Where should Ben test the brake first?", answer: "In a quiet place.", studentAnswer: "On a busy road.", explanationEn: "The mechanic advised testing it in a quiet place.", explanationZh: "mechanic 建议先在安静的地方测试 brake。", tag: "Safety" }
+    ],
+    wordStudy: [
+      { word: "brake", collocations: ["use the brakes", "check a brake", "brake smoothly"], similar: ["stop", "break"], note: "Brake slows a vehicle; break means damage something. They sound alike but differ in spelling and meaning." },
+      { word: "tyre", collocations: ["a flat tyre", "pump up a tyre", "repair a tyre"], similar: ["tire", "wheel"], note: "Tyre is British spelling (tire in US English); a tyre is the rubber part around a wheel." },
+      { word: "puncture", collocations: ["a tyre puncture", "repair a puncture", "get a puncture"], similar: ["hole", "flat tyre"], note: "A puncture is a small hole; a flat tyre can be the result of a puncture." }
+    ],
+    blanks: [
+      { sentenceBefore: "The", sentenceAfter: "fixed Ben's bicycle at the workshop.", answer: "mechanic", studentAnswer: "tool", explanationEn: "A mechanic is a person who repairs machines.", explanationZh: "mechanic 是修理机器的人。" },
+      { sentenceBefore: "Ben pushed the", sentenceAfter: "with his foot.", answer: "pedal", studentAnswer: "handlebar", explanationEn: "A pedal is pushed with the foot.", explanationZh: "pedal 是脚踩的踏板。" },
+      { sentenceBefore: "The back", sentenceAfter: "had lost its air.", answer: "tyre", studentAnswer: "chain", explanationEn: "A tyre is filled with air.", explanationZh: "充气的是 tyre 轮胎。" },
+      { sentenceBefore: "Use the", sentenceAfter: "to slow the bicycle.", answer: "brake", studentAnswer: "break", explanationEn: "A brake slows a bicycle; break means damage.", explanationZh: "brake 是刹车；break 是弄坏。" },
+      { sentenceBefore: "The bicycle", sentenceAfter: "made a noise as Ben rode.", answer: "chain", studentAnswer: "pump", explanationEn: "The chain made the noise in the reading.", explanationZh: "原文中发出噪声的是 chain。" },
+      { sentenceBefore: "The rubber tyre goes around a", sentenceAfter: ".", answer: "wheel", studentAnswer: "pedal", explanationEn: "The tyre fits around a wheel.", explanationZh: "tyre 包在 wheel 外面。" },
+      { sentenceBefore: "The mechanic used a", sentenceAfter: "to add air.", answer: "pump", studentAnswer: "brake", explanationEn: "A pump moves air into a tyre.", explanationZh: "pump 把空气打进轮胎。" },
+      { sentenceBefore: "The piece of glass caused a", sentenceAfter: "in the tyre.", answer: "puncture", studentAnswer: "pedal", explanationEn: "A puncture is a small hole.", explanationZh: "puncture 是被刺出的孔。" },
+      { sentenceBefore: "Ben held the", sentenceAfter: "to steer the bicycle.", answer: "handlebar", studentAnswer: "chain", explanationEn: "The handlebar is used to steer.", explanationZh: "handlebar 是控制方向的车把。" },
+      { sentenceBefore: "The mechanic chose a", sentenceAfter: "to remove the glass.", answer: "tool", studentAnswer: "wheel", explanationEn: "A tool helps with repair work.", explanationZh: "tool 是修理时使用的工具。" }
+    ],
+    corrections: [
+      { prompt: "The back wheel lost its air through a puncture.", answer: "The back tyre lost its air through a puncture.", studentAnswer: "The back wheel lost its air through a puncture.", explanationEn: "The tyre is the air-filled rubber part around the wheel.", explanationZh: "漏气的是 tyre；wheel 是整个车轮。", tag: "Part versus whole" },
+      { prompt: "The mechanic used a brake to fill the tyre with air.", answer: "The mechanic used a pump to fill the tyre with air.", studentAnswer: "The mechanic used a brake to fill the tyre with air.", explanationEn: "A pump adds air; a brake slows the bicycle.", explanationZh: "pump 打气；brake 减速。", tag: "Confusing nouns" },
+      { prompt: "Ben pushed the handlebar with his foot.", answer: "Ben pushed the pedal with his foot.", studentAnswer: "Ben pushed the handlebar with his foot.", explanationEn: "Feet push pedals; hands hold the handlebar.", explanationZh: "脚踩 pedal；手握 handlebar。", tag: "Collocation" },
+      { prompt: "The brake made a noise, so the mechanic cleaned it.", answer: "The chain made a noise, so the mechanic cleaned it.", studentAnswer: "The brake made a noise, so the mechanic cleaned it.", explanationEn: "The reading says the chain made a noise and was cleaned.", explanationZh: "原文中发声并被清洁的是 chain。", tag: "Reading evidence" },
+      { prompt: "Ben should test the brake first on a busy road.", answer: "Ben should test the brake first in a quiet place.", studentAnswer: "Ben should test the brake first on a busy road.", explanationEn: "The mechanic recommended a quiet place for safety.", explanationZh: "mechanic 建议在安静的地方先测试刹车。", tag: "Safety" }
+    ],
+    creativePrompt: "Use five words from today's list to explain how to check a bicycle before a ride.",
+    examples: [
+      { en: "The mechanic repaired a puncture in the back tyre.", zh: "修理工修好了后轮胎上的刺孔。" },
+      { en: "Use a pump to put air into the tyre.", zh: "用打气筒给轮胎充气。" },
+      { en: "Check the chain and brakes before riding.", zh: "骑行前检查链条和刹车。" }
+    ]
   }
 ];
 
