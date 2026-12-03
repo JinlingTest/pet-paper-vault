@@ -471,6 +471,10 @@ PAPERS = {
         "reading": "On Monday, Ben took his bicycle to a small workshop because the back tyre was flat. A mechanic found a puncture caused by a sharp piece of glass. She used a tool to remove the glass, repaired the tyre and filled it with air using a pump. While she worked, Ben noticed that one pedal was loose and the chain made a noise. The mechanic tightened the pedal and cleaned the chain. She also checked each wheel, the handlebar and the brakes before Ben rode away. She explained that a brake should stop the bicycle smoothly, and Ben should test it in a quiet place first. Ben thanked her and promised to check his bicycle regularly.",
         "words": ["mechanic", "pedal", "tyre", "brake", "chain", "wheel", "pump", "puncture", "handlebar", "tool"],
     },
+    "041": {
+        "reading": "On Sunday morning, a snowflake landed on Mia's window. Outside, frost covered the grass and a thin layer of ice made the path slippery. Mia put on her coat and scarf before going out with her brother. Their father used a shovel to clear the path so nobody would fall. In the garden, the children made a snowman and gave it a carrot nose. Mia rolled a small snowball, but she did not throw it at anyone. They wanted to ride a sled down the hill, yet their father asked them to wait until he checked that the hill was safe. By evening, the cold weather began to freeze the water in a bowl outside, so everyone went indoors for a warm drink.",
+        "words": ["snowflake", "snowman", "sled", "scarf", "frost", "ice", "slippery", "freeze", "shovel", "snowball"],
+    },
 }
 
 

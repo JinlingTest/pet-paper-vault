@@ -2460,6 +2460,61 @@ export const papers: Paper[] = [
       { en: "Use a pump to put air into the tyre.", zh: "用打气筒给轮胎充气。" },
       { en: "Check the chain and brakes before riding.", zh: "骑行前检查链条和刹车。" }
     ]
+  },
+  {
+    id: "041", version: "v41", date: "2026-12-03", topic: "A Snowy Day",
+    title: "English Daily Vocabulary: A Snowy Day",
+    words: [
+      { word: "snowflake", meaning: "雪花", phonetic: "/ˈsnoʊfleɪk/", audioUrl: "/audio/papers/041/words/snowflake.mp3" },
+      { word: "snowman", meaning: "雪人", phonetic: "/ˈsnoʊmæn/", audioUrl: "/audio/papers/041/words/snowman.mp3" },
+      { word: "sled", meaning: "雪橇", phonetic: "/sled/", audioUrl: "/audio/papers/041/words/sled.mp3" },
+      { word: "scarf", meaning: "围巾", phonetic: "/skɑːrf/", audioUrl: "/audio/papers/041/words/scarf.mp3" },
+      { word: "frost", meaning: "霜", phonetic: "/frɔːst/", audioUrl: "/audio/papers/041/words/frost.mp3" },
+      { word: "ice", meaning: "冰", phonetic: "/aɪs/", audioUrl: "/audio/papers/041/words/ice.mp3" },
+      { word: "slippery", meaning: "湿滑的", phonetic: "/ˈslɪpəri/", audioUrl: "/audio/papers/041/words/slippery.mp3" },
+      { word: "freeze", meaning: "结冰；冻住", phonetic: "/friːz/", audioUrl: "/audio/papers/041/words/freeze.mp3" },
+      { word: "shovel", meaning: "铲子；铲", phonetic: "/ˈʃʌvəl/", audioUrl: "/audio/papers/041/words/shovel.mp3" },
+      { word: "snowball", meaning: "雪球", phonetic: "/ˈsnoʊbɔːl/", audioUrl: "/audio/papers/041/words/snowball.mp3" }
+    ],
+    reading: "On Sunday morning, a snowflake landed on Mia's window. Outside, frost covered the grass and a thin layer of ice made the path slippery. Mia put on her coat and scarf before going out with her brother. Their father used a shovel to clear the path so nobody would fall. In the garden, the children made a snowman and gave it a carrot nose. Mia rolled a small snowball, but she did not throw it at anyone. They wanted to ride a sled down the hill, yet their father asked them to wait until he checked that the hill was safe. By evening, the cold weather began to freeze the water in a bowl outside, so everyone went indoors for a warm drink.",
+    readingAudioUrl: "/audio/papers/041/reading.mp3",
+    questions: [
+      { question: "What made the path slippery?", answer: "A thin layer of ice.", studentAnswer: "The scarf.", explanationEn: "Ice on the path made it slippery.", explanationZh: "路上的薄 ice 让小路 slippery。", tag: "Cause" },
+      { question: "Why did their father use a shovel?", answer: "To clear the path so nobody would fall.", studentAnswer: "To build the snowman.", explanationEn: "He cleared the path for safety.", explanationZh: "爸爸用 shovel 清理小路，防止有人滑倒。", tag: "Purpose" },
+      { question: "What did the children give the snowman?", answer: "A carrot nose.", studentAnswer: "A scarf.", explanationEn: "The reading says they gave it a carrot nose.", explanationZh: "原文说 snowman 有一个胡萝卜鼻子。", tag: "Detail" },
+      { question: "Did Mia throw the snowball at anyone?", answer: "No.", studentAnswer: "Yes, at her brother.", explanationEn: "She rolled a snowball but did not throw it.", explanationZh: "Mia 滚了 snowball，却没有扔向任何人。", tag: "Negation" },
+      { question: "Why did they wait before riding the sled?", answer: "Their father wanted to check that the hill was safe.", studentAnswer: "The sled was broken.", explanationEn: "Their father first checked whether the hill was safe.", explanationZh: "爸爸要先确认山坡安全，才让他们坐 sled。", tag: "Safety" }
+    ],
+    wordStudy: [
+      { word: "frost", collocations: ["morning frost", "frost on the grass", "a layer of frost"], similar: ["ice", "snow"], note: "Frost is a thin layer of ice crystals on a surface; snow falls from clouds." },
+      { word: "freeze", collocations: ["water can freeze", "freeze overnight", "below freezing"], similar: ["turn to ice", "melt"], note: "Freeze means become solid from cold; melt is the opposite." },
+      { word: "slippery", collocations: ["a slippery path", "slippery ice", "be careful on slippery ground"], similar: ["slick", "safe"], note: "Slippery means easy to slide on, not safe to run on." }
+    ],
+    blanks: [
+      { sentenceBefore: "A single", sentenceAfter: "landed on Mia's window.", answer: "snowflake", studentAnswer: "snowball", explanationEn: "A snowflake is one small piece of falling snow.", explanationZh: "snowflake 是一片飘落的雪花。" },
+      { sentenceBefore: "The children made a", sentenceAfter: "with a carrot nose.", answer: "snowman", studentAnswer: "snowball", explanationEn: "A snowman is a figure made of snow.", explanationZh: "snowman 是用雪堆出的人形。" },
+      { sentenceBefore: "They wanted to ride a", sentenceAfter: "down the hill.", answer: "sled", studentAnswer: "shovel", explanationEn: "A sled is used to slide down a snowy slope.", explanationZh: "sled 是滑下雪坡的雪橇。" },
+      { sentenceBefore: "Mia wore a", sentenceAfter: "around her neck.", answer: "scarf", studentAnswer: "sled", explanationEn: "A scarf is worn around the neck.", explanationZh: "scarf 围在脖子上。" },
+      { sentenceBefore: "White", sentenceAfter: "covered the grass in the morning.", answer: "frost", studentAnswer: "scarf", explanationEn: "Frost forms on cold surfaces.", explanationZh: "frost 是寒冷时表面形成的霜。" },
+      { sentenceBefore: "A thin layer of", sentenceAfter: "covered the path.", answer: "ice", studentAnswer: "snowflake", explanationEn: "Ice made the path slippery.", explanationZh: "一层 ice 让路变滑。" },
+      { sentenceBefore: "They walked slowly because the path was", sentenceAfter: ".", answer: "slippery", studentAnswer: "freeze", explanationEn: "Slippery describes a surface that is easy to slide on.", explanationZh: "slippery 描述容易打滑的路面。" },
+      { sentenceBefore: "Cold weather can", sentenceAfter: "water in a bowl.", answer: "freeze", studentAnswer: "frost", explanationEn: "Freeze is a verb meaning turn to ice.", explanationZh: "freeze 是使水结冰的动词。" },
+      { sentenceBefore: "Their father used a", sentenceAfter: "to clear the path.", answer: "shovel", studentAnswer: "sled", explanationEn: "A shovel is a tool for moving snow.", explanationZh: "shovel 是铲雪的工具。" },
+      { sentenceBefore: "Mia rolled a small", sentenceAfter: "but did not throw it.", answer: "snowball", studentAnswer: "snowman", explanationEn: "A snowball is a small ball made of snow.", explanationZh: "snowball 是滚成球的雪。" }
+    ],
+    corrections: [
+      { prompt: "Mia wore a sled around her neck.", answer: "Mia wore a scarf around her neck.", studentAnswer: "Mia wore a sled around her neck.", explanationEn: "A scarf is clothing; a sled is for travelling on snow.", explanationZh: "scarf 是围巾；sled 是雪橇。", tag: "Word choice" },
+      { prompt: "Their father used a snowball to clear the path.", answer: "Their father used a shovel to clear the path.", studentAnswer: "Their father used a snowball to clear the path.", explanationEn: "A shovel is the tool for clearing snow.", explanationZh: "清理积雪的工具是 shovel。", tag: "Meaning" },
+      { prompt: "The path was slippery because of the scarf.", answer: "The path was slippery because of the ice.", studentAnswer: "The path was slippery because of the scarf.", explanationEn: "Ice, not clothing, made the path slippery.", explanationZh: "导致 slippery 的是 ice，不是围巾。", tag: "Reading evidence" },
+      { prompt: "Mia threw a snowball at her brother.", answer: "Mia rolled a snowball but did not throw it at anyone.", studentAnswer: "Mia threw a snowball at her brother.", explanationEn: "The passage explicitly says she did not throw it.", explanationZh: "原文明确说她没有扔 snowball。", tag: "Negation" },
+      { prompt: "Frost means snow falling from a cloud.", answer: "Frost means ice crystals forming on a cold surface.", studentAnswer: "Frost means snow falling from a cloud.", explanationEn: "Frost forms on surfaces; snow falls from clouds.", explanationZh: "frost 在冷的表面形成；雪从云中落下。", tag: "Confusing nouns" }
+    ],
+    creativePrompt: "Use five words from today's list to describe how to play safely on a snowy day.",
+    examples: [
+      { en: "Frost and ice made the path slippery.", zh: "霜和冰让小路变得湿滑。" },
+      { en: "We used a shovel before riding the sled.", zh: "坐雪橇前我们先用铲子清理积雪。" },
+      { en: "A snowflake landed on our snowman.", zh: "一片雪花落在我们的雪人身上。" }
+    ]
   }
 ];
 

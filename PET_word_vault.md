@@ -842,6 +842,27 @@ Worksheet route:
 
 - /papers/040
 
+### v41 - A Snowy Day - 2026-12-03
+
+Paper id: 041
+
+Recorded words:
+
+1. snowflake - 雪花
+2. snowman - 雪人
+3. sled - 雪橇
+4. scarf - 围巾
+5. frost - 霜
+6. ice - 冰
+7. slippery - 湿滑的
+8. freeze - 结冰；冻住
+9. shovel - 铲子；铲
+10. snowball - 雪球
+
+Worksheet route:
+
+- /papers/041
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.
