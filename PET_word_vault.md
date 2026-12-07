@@ -884,6 +884,27 @@ Worksheet route:
 
 - /papers/042
 
+### v43 - At the Pharmacy - 2026-12-08
+
+Paper id: 043
+
+Recorded words:
+
+1. pharmacy - 药房
+2. pharmacist - 药剂师
+3. prescription - 处方
+4. dose - 一次用量
+5. label - 标签
+6. tablet - 药片；平板设备
+7. syrup - 糖浆；糖浆状药液
+8. allergy - 过敏
+9. cough - 咳嗽
+10. fever - 发烧
+
+Worksheet route:
+
+- /papers/043
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

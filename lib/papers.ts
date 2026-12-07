@@ -2570,6 +2570,61 @@ export const papers: Paper[] = [
       { en: "A firefighter showed us a hose and a ladder.", zh: "消防员向我们展示了水管和梯子。" },
       { en: "Tell an adult if you see smoke or fire.", zh: "看到烟或火时要告诉大人。" }
     ]
+  },
+  {
+    id: "043", version: "v43", date: "2026-12-08", topic: "At the Pharmacy",
+    title: "English Daily Vocabulary: At the Pharmacy",
+    words: [
+      { word: "pharmacy", meaning: "药房", phonetic: "/ˈfɑːrməsi/", audioUrl: "/audio/papers/043/words/pharmacy.mp3" },
+      { word: "pharmacist", meaning: "药剂师", phonetic: "/ˈfɑːrməsɪst/", audioUrl: "/audio/papers/043/words/pharmacist.mp3" },
+      { word: "prescription", meaning: "处方", phonetic: "/prɪˈskrɪpʃən/", audioUrl: "/audio/papers/043/words/prescription.mp3" },
+      { word: "dose", meaning: "一次用量", phonetic: "/doʊs/", audioUrl: "/audio/papers/043/words/dose.mp3" },
+      { word: "label", meaning: "标签", phonetic: "/ˈleɪbəl/", audioUrl: "/audio/papers/043/words/label.mp3" },
+      { word: "tablet", meaning: "药片；平板设备", phonetic: "/ˈtæblət/", audioUrl: "/audio/papers/043/words/tablet.mp3" },
+      { word: "syrup", meaning: "糖浆；糖浆状药液", phonetic: "/ˈsɪrəp/", audioUrl: "/audio/papers/043/words/syrup.mp3" },
+      { word: "allergy", meaning: "过敏", phonetic: "/ˈælərdʒi/", audioUrl: "/audio/papers/043/words/allergy.mp3" },
+      { word: "cough", meaning: "咳嗽", phonetic: "/kɔːf/", audioUrl: "/audio/papers/043/words/cough.mp3" },
+      { word: "fever", meaning: "发烧", phonetic: "/ˈfiːvər/", audioUrl: "/audio/papers/043/words/fever.mp3" }
+    ],
+    reading: "On Tuesday, Emma went to the pharmacy with her father. She had a cough and a fever, and their doctor had given them a prescription. The pharmacist checked the prescription and asked whether Emma had any allergy. Her father explained that she was allergic to one ingredient, so the pharmacist checked the medicine carefully with the doctor. She showed them a bottle of syrup and a packet of tablets, but said they should only take the medicine the doctor had approved. She pointed to the label and explained where the written instructions were. Emma's father asked about the correct dose, and the pharmacist checked the doctor's directions before answering. They thanked her and went home to rest.",
+    readingAudioUrl: "/audio/papers/043/reading.mp3",
+    questions: [
+      { question: "Who went to the pharmacy with Emma?", answer: "Her father.", studentAnswer: "Her teacher.", explanationEn: "Emma visited with her father.", explanationZh: "陪 Emma 去 pharmacy 的是父亲。", tag: "People" },
+      { question: "What two symptoms did Emma have?", answer: "A cough and a fever.", studentAnswer: "A headache and a sore tooth.", explanationEn: "The passage names a cough and a fever.", explanationZh: "文中说她有 cough 和 fever。", tag: "Detail" },
+      { question: "Why did the pharmacist check with the doctor?", answer: "Emma had an allergy to one ingredient.", studentAnswer: "The pharmacy was closing.", explanationEn: "The allergy made it important to check the medicine with the doctor.", explanationZh: "因为 Emma 有 allergy，药剂师向医生核实。", tag: "Reason" },
+      { question: "Where were the written instructions?", answer: "On the label.", studentAnswer: "On the shop window.", explanationEn: "The pharmacist pointed to the label.", explanationZh: "书面说明在 label 上。", tag: "Place" },
+      { question: "How did the pharmacist answer the dose question?", answer: "She checked the doctor's directions first.", studentAnswer: "She guessed from the bottle size.", explanationEn: "She checked the doctor's directions before answering.", explanationZh: "她先核对医生的指示，再回答 dose 问题。", tag: "Sequence" }
+    ],
+    wordStudy: [
+      { word: "pharmacy", collocations: ["go to a pharmacy", "local pharmacy", "pharmacy counter"], similar: ["drugstore", "pharmacist"], note: "A pharmacy is a place; a pharmacist is a trained professional who works there." },
+      { word: "prescription", collocations: ["a doctor's prescription", "fill a prescription", "check a prescription"], similar: ["doctor's order", "label"], note: "A prescription comes from a medical professional; a label is attached to the medicine container." },
+      { word: "tablet", collocations: ["a packet of tablets", "medicine tablet", "tablet computer"], similar: ["pill", "syrup"], note: "A tablet is a solid piece of medicine or a flat computer; syrup is a liquid." }
+    ],
+    blanks: [
+      { sentenceBefore: "Emma and her father went to the", sentenceAfter: ".", answer: "pharmacy", studentAnswer: "pharmacist", explanationEn: "A pharmacy is a place.", explanationZh: "pharmacy 是药房这个地点。" },
+      { sentenceBefore: "The", sentenceAfter: "checked the doctor's directions.", answer: "pharmacist", studentAnswer: "pharmacy", explanationEn: "A pharmacist is a trained person.", explanationZh: "pharmacist 是药剂师。" },
+      { sentenceBefore: "The doctor gave them a", sentenceAfter: "for the medicine.", answer: "prescription", studentAnswer: "label", explanationEn: "A prescription is written by a medical professional.", explanationZh: "prescription 是专业人员开的处方。" },
+      { sentenceBefore: "Her father asked about the correct", sentenceAfter: ".", answer: "dose", studentAnswer: "cough", explanationEn: "Dose means the amount taken at one time.", explanationZh: "dose 指一次用量。" },
+      { sentenceBefore: "The written instructions were on the", sentenceAfter: ".", answer: "label", studentAnswer: "tablet", explanationEn: "A label is attached to a container.", explanationZh: "label 是容器上的标签。" },
+      { sentenceBefore: "A medicine", sentenceAfter: "is solid, not liquid.", answer: "tablet", studentAnswer: "syrup", explanationEn: "A tablet is solid medicine.", explanationZh: "tablet 是固体药片。" },
+      { sentenceBefore: "The liquid medicine was a", sentenceAfter: ".", answer: "syrup", studentAnswer: "tablet", explanationEn: "Syrup is liquid, unlike a tablet.", explanationZh: "syrup 是液体；tablet 是固体。" },
+      { sentenceBefore: "Emma had an", sentenceAfter: "to one ingredient.", answer: "allergy", studentAnswer: "fever", explanationEn: "An allergy is a reaction to a substance.", explanationZh: "allergy 是对某种物质的过敏反应。" },
+      { sentenceBefore: "Emma kept coughing because she had a", sentenceAfter: ".", answer: "cough", studentAnswer: "dose", explanationEn: "Cough is the noun for coughing.", explanationZh: "cough 是咳嗽。" },
+      { sentenceBefore: "Her high body temperature meant she had a", sentenceAfter: ".", answer: "fever", studentAnswer: "label", explanationEn: "Fever means an unusually high body temperature.", explanationZh: "fever 是发烧。" }
+    ],
+    corrections: [
+      { prompt: "The pharmacy asked Emma about her allergy.", answer: "The pharmacist asked Emma about her allergy.", studentAnswer: "The pharmacy asked Emma about her allergy.", explanationEn: "The pharmacist is a person; the pharmacy is the place.", explanationZh: "提问的是 pharmacist；pharmacy 是地点。", tag: "Person versus place" },
+      { prompt: "The doctor wrote a label for Emma to bring to the shop.", answer: "The doctor wrote a prescription for Emma to bring to the shop.", studentAnswer: "The doctor wrote a label for Emma to bring to the shop.", explanationEn: "The doctor provides a prescription; a label goes on a container.", explanationZh: "医生开 prescription；label 贴在药品容器上。", tag: "Confusing nouns" },
+      { prompt: "A tablet is liquid medicine in a bottle.", answer: "Syrup is liquid medicine in a bottle.", studentAnswer: "A tablet is liquid medicine in a bottle.", explanationEn: "Syrup is liquid; a medicine tablet is solid.", explanationZh: "syrup 是液体；tablet 是固体药片。", tag: "Meaning" },
+      { prompt: "The pharmacist guessed the dose from the bottle size.", answer: "The pharmacist checked the doctor's directions before answering about the dose.", studentAnswer: "The pharmacist guessed the dose from the bottle size.", explanationEn: "She checked the doctor's directions and did not guess.", explanationZh: "她查了医生的指示，没有猜测 dose。", tag: "Reading evidence" },
+      { prompt: "Emma had a cough and an allergy instead of a fever.", answer: "Emma had a cough and a fever, and also had an allergy.", studentAnswer: "Emma had a cough and an allergy instead of a fever.", explanationEn: "She had both symptoms plus an allergy to an ingredient.", explanationZh: "她有 cough 和 fever，并对一种成分过敏。", tag: "Reading evidence" }
+    ],
+    creativePrompt: "Use five words from today's list to describe questions you would ask a pharmacist about a prescription.",
+    examples: [
+      { en: "The pharmacist checked the prescription carefully.", zh: "药剂师仔细核对了处方。" },
+      { en: "The label has written instructions about the medicine.", zh: "标签上有关于药品的书面说明。" },
+      { en: "Tell the pharmacist about any allergy before taking medicine.", zh: "服药前要告知药剂师任何过敏情况。" }
+    ]
   }
 ];
 

@@ -479,6 +479,10 @@ PAPERS = {
         "reading": "On Friday, Ava's class visited the local fire station. A firefighter showed them a hose, a ladder and a fire extinguisher. She explained that the hose carries water, while an extinguisher can put out a small fire when used by a trained adult. Then she played the sound of a fire alarm. The children practised how to evacuate their classroom calmly: leave their bags, follow the teacher and go to the meeting point outside. Ava asked what to do if she saw smoke. The firefighter said to move away, tell an adult and call the emergency number with an adult's help. Firefighters can rescue people, but children should never go back into a burning building. The class thanked her for the lesson.",
         "words": ["firefighter", "fire", "hose", "ladder", "alarm", "smoke", "rescue", "emergency", "extinguisher", "evacuate"],
     },
+    "043": {
+        "reading": "On Tuesday, Emma went to the pharmacy with her father. She had a cough and a fever, and their doctor had given them a prescription. The pharmacist checked the prescription and asked whether Emma had any allergy. Her father explained that she was allergic to one ingredient, so the pharmacist checked the medicine carefully with the doctor. She showed them a bottle of syrup and a packet of tablets, but said they should only take the medicine the doctor had approved. She pointed to the label and explained where the written instructions were. Emma's father asked about the correct dose, and the pharmacist checked the doctor's directions before answering. They thanked her and went home to rest.",
+        "words": ["pharmacy", "pharmacist", "prescription", "dose", "label", "tablet", "syrup", "allergy", "cough", "fever"],
+    },
 }
 
 
