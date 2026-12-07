@@ -863,6 +863,27 @@ Worksheet route:
 
 - /papers/041
 
+### v42 - A Visit to the Fire Station - 2026-12-07
+
+Paper id: 042
+
+Recorded words:
+
+1. firefighter - 消防员
+2. fire - 火；火灾
+3. hose - 水管；软管
+4. ladder - 梯子
+5. alarm - 警报器；警报
+6. smoke - 烟；冒烟
+7. rescue - 营救；救援
+8. emergency - 紧急情况
+9. extinguisher - 灭火器
+10. evacuate - 疏散；撤离
+
+Worksheet route:
+
+- /papers/042
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

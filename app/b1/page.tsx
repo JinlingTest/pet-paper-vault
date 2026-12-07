@@ -43,7 +43,8 @@ const topicZh: Record<string, string> = {
   "038": "看牙医",
   "039": "游泳课",
   "040": "自行车维修",
-  "041": "雪天活动"
+  "041": "雪天活动",
+  "042": "参观消防站"
 };
 
 export const metadata = {

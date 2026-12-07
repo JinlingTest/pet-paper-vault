@@ -2515,6 +2515,61 @@ export const papers: Paper[] = [
       { en: "We used a shovel before riding the sled.", zh: "坐雪橇前我们先用铲子清理积雪。" },
       { en: "A snowflake landed on our snowman.", zh: "一片雪花落在我们的雪人身上。" }
     ]
+  },
+  {
+    id: "042", version: "v42", date: "2026-12-07", topic: "A Visit to the Fire Station",
+    title: "English Daily Vocabulary: A Visit to the Fire Station",
+    words: [
+      { word: "firefighter", meaning: "消防员", phonetic: "/ˈfaɪərfaɪtər/", audioUrl: "/audio/papers/042/words/firefighter.mp3" },
+      { word: "fire", meaning: "火；火灾", phonetic: "/faɪər/", audioUrl: "/audio/papers/042/words/fire.mp3" },
+      { word: "hose", meaning: "水管；软管", phonetic: "/hoʊz/", audioUrl: "/audio/papers/042/words/hose.mp3" },
+      { word: "ladder", meaning: "梯子", phonetic: "/ˈlædər/", audioUrl: "/audio/papers/042/words/ladder.mp3" },
+      { word: "alarm", meaning: "警报器；警报", phonetic: "/əˈlɑːrm/", audioUrl: "/audio/papers/042/words/alarm.mp3" },
+      { word: "smoke", meaning: "烟；冒烟", phonetic: "/smoʊk/", audioUrl: "/audio/papers/042/words/smoke.mp3" },
+      { word: "rescue", meaning: "营救；救援", phonetic: "/ˈreskjuː/", audioUrl: "/audio/papers/042/words/rescue.mp3" },
+      { word: "emergency", meaning: "紧急情况", phonetic: "/ɪˈmɜːrdʒənsi/", audioUrl: "/audio/papers/042/words/emergency.mp3" },
+      { word: "extinguisher", meaning: "灭火器", phonetic: "/ɪkˈstɪŋɡwɪʃər/", audioUrl: "/audio/papers/042/words/extinguisher.mp3" },
+      { word: "evacuate", meaning: "疏散；撤离", phonetic: "/ɪˈvækjueɪt/", audioUrl: "/audio/papers/042/words/evacuate.mp3" }
+    ],
+    reading: "On Friday, Ava's class visited the local fire station. A firefighter showed them a hose, a ladder and a fire extinguisher. She explained that the hose carries water, while an extinguisher can put out a small fire when used by a trained adult. Then she played the sound of a fire alarm. The children practised how to evacuate their classroom calmly: leave their bags, follow the teacher and go to the meeting point outside. Ava asked what to do if she saw smoke. The firefighter said to move away, tell an adult and call the emergency number with an adult's help. Firefighters can rescue people, but children should never go back into a burning building. The class thanked her for the lesson.",
+    readingAudioUrl: "/audio/papers/042/reading.mp3",
+    questions: [
+      { question: "Where did Ava's class go?", answer: "To the local fire station.", studentAnswer: "To a hospital.", explanationEn: "The first sentence names the fire station.", explanationZh: "开头写的是参观当地消防站。", tag: "Place" },
+      { question: "What carries water?", answer: "A hose.", studentAnswer: "A ladder.", explanationEn: "The firefighter explained that the hose carries water.", explanationZh: "hose 是输送水的软管；ladder 是梯子。", tag: "Function" },
+      { question: "What should children leave behind when evacuating?", answer: "Their bags.", studentAnswer: "Their teacher.", explanationEn: "They were told to leave their bags and follow the teacher.", explanationZh: "evacuate 时留下书包，跟随老师。", tag: "Safety" },
+      { question: "What should Ava do if she sees smoke?", answer: "Move away and tell an adult.", studentAnswer: "Go back into the building.", explanationEn: "The firefighter said to move away and tell an adult.", explanationZh: "看到 smoke 要离开并告知大人。", tag: "Safety" },
+      { question: "Should children go back into a burning building?", answer: "No.", studentAnswer: "Yes, to rescue their bags.", explanationEn: "Children should never go back into a burning building.", explanationZh: "孩子绝不能返回着火的建筑。", tag: "Negation" }
+    ],
+    wordStudy: [
+      { word: "alarm", collocations: ["fire alarm", "hear an alarm", "sound the alarm"], similar: ["warning", "emergency"], note: "An alarm is a warning sound or device; an emergency is a serious situation requiring quick action." },
+      { word: "evacuate", collocations: ["evacuate a building", "evacuate calmly", "evacuation route"], similar: ["leave", "rescue"], note: "Evacuate means leave a dangerous place; rescue means bring someone to safety." },
+      { word: "extinguisher", collocations: ["fire extinguisher", "use an extinguisher", "check an extinguisher"], similar: ["hose", "alarm"], note: "An extinguisher is a device for a small fire; a hose carries water, and an alarm warns people." }
+    ],
+    blanks: [
+      { sentenceBefore: "A", sentenceAfter: "showed the class around the station.", answer: "firefighter", studentAnswer: "extinguisher", explanationEn: "A firefighter is a trained person.", explanationZh: "firefighter 是受过训练的消防员。" },
+      { sentenceBefore: "A small", sentenceAfter: "can still be dangerous.", answer: "fire", studentAnswer: "alarm", explanationEn: "Fire is burning; an alarm warns about danger.", explanationZh: "fire 是火；alarm 是警报。" },
+      { sentenceBefore: "Water travelled through the", sentenceAfter: ".", answer: "hose", studentAnswer: "ladder", explanationEn: "A hose is a flexible tube for water.", explanationZh: "hose 是送水的软管。" },
+      { sentenceBefore: "The firefighters used a", sentenceAfter: "to reach a high window.", answer: "ladder", studentAnswer: "hose", explanationEn: "A ladder helps people climb up.", explanationZh: "ladder 帮助人爬到高处。" },
+      { sentenceBefore: "The fire", sentenceAfter: "made a loud warning sound.", answer: "alarm", studentAnswer: "emergency", explanationEn: "An alarm gives a warning sound.", explanationZh: "alarm 发出警示声音。" },
+      { sentenceBefore: "Ava saw dark", sentenceAfter: "and moved away.", answer: "smoke", studentAnswer: "firefighter", explanationEn: "Smoke can rise from burning material.", explanationZh: "smoke 是燃烧时产生的烟。" },
+      { sentenceBefore: "Firefighters train to", sentenceAfter: "people from danger.", answer: "rescue", studentAnswer: "evacuate", explanationEn: "Rescue means bring someone to safety.", explanationZh: "rescue 是把别人从危险中救出。" },
+      { sentenceBefore: "Call for help in an", sentenceAfter: ".", answer: "emergency", studentAnswer: "alarm", explanationEn: "An emergency is a serious urgent situation.", explanationZh: "emergency 是需要迅速处理的紧急情况。" },
+      { sentenceBefore: "A trained adult used a fire", sentenceAfter: "on a small fire.", answer: "extinguisher", studentAnswer: "ladder", explanationEn: "An extinguisher is used to put out a small fire.", explanationZh: "extinguisher 是灭火器。" },
+      { sentenceBefore: "When the alarm sounds, people should", sentenceAfter: "the building calmly.", answer: "evacuate", studentAnswer: "rescue", explanationEn: "Evacuate means leave a dangerous place.", explanationZh: "evacuate 是有序撤离。" }
+    ],
+    corrections: [
+      { prompt: "The ladder carried water to the fire.", answer: "The hose carried water to the fire.", studentAnswer: "The ladder carried water to the fire.", explanationEn: "A hose carries water; a ladder helps people reach high places.", explanationZh: "hose 输水；ladder 用于登高。", tag: "Confusing tools" },
+      { prompt: "The emergency made a loud warning sound.", answer: "The alarm made a loud warning sound.", studentAnswer: "The emergency made a loud warning sound.", explanationEn: "An alarm is the warning sound; an emergency is the dangerous situation.", explanationZh: "alarm 是警报声；emergency 是紧急情况。", tag: "Meaning" },
+      { prompt: "The children went back inside to rescue their bags.", answer: "The children left their bags and evacuated the building.", studentAnswer: "The children went back inside to rescue their bags.", explanationEn: "They should leave bags behind and never return to a burning building.", explanationZh: "应留下书包并撤离，绝不能返回火场。", tag: "Safety" },
+      { prompt: "An extinguisher is a person who fights fires.", answer: "A firefighter is a person who fights fires.", studentAnswer: "An extinguisher is a person who fights fires.", explanationEn: "A firefighter is a person; an extinguisher is a device.", explanationZh: "firefighter 是人；extinguisher 是设备。", tag: "Person versus object" },
+      { prompt: "Evacuate means bring another person out of danger.", answer: "Rescue means bring another person out of danger.", studentAnswer: "Evacuate means bring another person out of danger.", explanationEn: "Rescue helps another person; evacuate means leave a place.", explanationZh: "rescue 是救别人；evacuate 是撤离危险地点。", tag: "Confusing verbs" }
+    ],
+    creativePrompt: "Use five words from today's list to explain what to do during a school fire drill.",
+    examples: [
+      { en: "The alarm warned us to evacuate calmly.", zh: "警报提醒我们有序撤离。" },
+      { en: "A firefighter showed us a hose and a ladder.", zh: "消防员向我们展示了水管和梯子。" },
+      { en: "Tell an adult if you see smoke or fire.", zh: "看到烟或火时要告诉大人。" }
+    ]
   }
 ];
 

@@ -475,6 +475,10 @@ PAPERS = {
         "reading": "On Sunday morning, a snowflake landed on Mia's window. Outside, frost covered the grass and a thin layer of ice made the path slippery. Mia put on her coat and scarf before going out with her brother. Their father used a shovel to clear the path so nobody would fall. In the garden, the children made a snowman and gave it a carrot nose. Mia rolled a small snowball, but she did not throw it at anyone. They wanted to ride a sled down the hill, yet their father asked them to wait until he checked that the hill was safe. By evening, the cold weather began to freeze the water in a bowl outside, so everyone went indoors for a warm drink.",
         "words": ["snowflake", "snowman", "sled", "scarf", "frost", "ice", "slippery", "freeze", "shovel", "snowball"],
     },
+    "042": {
+        "reading": "On Friday, Ava's class visited the local fire station. A firefighter showed them a hose, a ladder and a fire extinguisher. She explained that the hose carries water, while an extinguisher can put out a small fire when used by a trained adult. Then she played the sound of a fire alarm. The children practised how to evacuate their classroom calmly: leave their bags, follow the teacher and go to the meeting point outside. Ava asked what to do if she saw smoke. The firefighter said to move away, tell an adult and call the emergency number with an adult's help. Firefighters can rescue people, but children should never go back into a burning building. The class thanked her for the lesson.",
+        "words": ["firefighter", "fire", "hose", "ladder", "alarm", "smoke", "rescue", "emergency", "extinguisher", "evacuate"],
+    },
 }
 
 
