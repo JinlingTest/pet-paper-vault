@@ -2625,6 +2625,61 @@ export const papers: Paper[] = [
       { en: "The label has written instructions about the medicine.", zh: "标签上有关于药品的书面说明。" },
       { en: "Tell the pharmacist about any allergy before taking medicine.", zh: "服药前要告知药剂师任何过敏情况。" }
     ]
+  },
+  {
+    id: "044", version: "v44", date: "2026-12-11", topic: "The School Orchestra",
+    title: "English Daily Vocabulary: The School Orchestra",
+    words: [
+      { word: "orchestra", meaning: "管弦乐队", phonetic: "/ˈɔːrkɪstrə/", audioUrl: "/audio/papers/044/words/orchestra.mp3" },
+      { word: "conductor", meaning: "指挥", phonetic: "/kənˈdʌktər/", audioUrl: "/audio/papers/044/words/conductor.mp3" },
+      { word: "violin", meaning: "小提琴", phonetic: "/ˌvaɪəˈlɪn/", audioUrl: "/audio/papers/044/words/violin.mp3" },
+      { word: "flute", meaning: "长笛", phonetic: "/fluːt/", audioUrl: "/audio/papers/044/words/flute.mp3" },
+      { word: "drum", meaning: "鼓", phonetic: "/drʌm/", audioUrl: "/audio/papers/044/words/drum.mp3" },
+      { word: "trumpet", meaning: "小号", phonetic: "/ˈtrʌmpɪt/", audioUrl: "/audio/papers/044/words/trumpet.mp3" },
+      { word: "rehearsal", meaning: "排练", phonetic: "/rɪˈhɜːrsəl/", audioUrl: "/audio/papers/044/words/rehearsal.mp3" },
+      { word: "harmony", meaning: "和声；和谐", phonetic: "/ˈhɑːrməni/", audioUrl: "/audio/papers/044/words/harmony.mp3" },
+      { word: "piano", meaning: "钢琴", phonetic: "/piˈænoʊ/", audioUrl: "/audio/papers/044/words/piano.mp3" },
+      { word: "choir", meaning: "合唱团", phonetic: "/ˈkwaɪər/", audioUrl: "/audio/papers/044/words/choir.mp3" }
+    ],
+    reading: "On Thursday afternoon, the school orchestra met for a rehearsal. Their conductor asked everyone to listen before starting. Maya played the violin, Ben played the flute, and Leo played the trumpet. At the back, a student tapped a drum to keep a steady beat. The piano joined them for the second piece. At first, the trumpet was too loud, so the conductor asked Leo to play more softly. The instruments then sounded better in harmony. After the break, the school choir came in to practise a song with the orchestra. Maya felt nervous about Saturday's concert, but the rehearsal helped her feel ready. The conductor thanked everyone for listening to one another.",
+    readingAudioUrl: "/audio/papers/044/reading.mp3",
+    questions: [
+      { question: "When did the orchestra rehearse?", answer: "On Thursday afternoon.", studentAnswer: "On Saturday morning.", explanationEn: "The rehearsal was on Thursday afternoon; the concert was on Saturday.", explanationZh: "rehearsal 在周四下午，concert 才在周六。", tag: "Time" },
+      { question: "Which instrument did Maya play?", answer: "The violin.", studentAnswer: "The flute.", explanationEn: "Maya played the violin; Ben played the flute.", explanationZh: "Maya 拉 violin；Ben 吹 flute。", tag: "People" },
+      { question: "Why did the conductor ask Leo to play more softly?", answer: "The trumpet was too loud.", studentAnswer: "The piano was broken.", explanationEn: "Leo's trumpet was louder than the other instruments.", explanationZh: "Leo 的 trumpet 声音太大。", tag: "Reason" },
+      { question: "What did the choir practise after the break?", answer: "A song with the orchestra.", studentAnswer: "A drum solo.", explanationEn: "The choir practised a song with the orchestra.", explanationZh: "choir 与 orchestra 一起排练歌曲。", tag: "Detail" },
+      { question: "How did Maya feel after the rehearsal?", answer: "Ready for the concert.", studentAnswer: "More nervous than before.", explanationEn: "The rehearsal helped her feel ready.", explanationZh: "排练后 Maya 觉得准备好了。", tag: "Feeling" }
+    ],
+    wordStudy: [
+      { word: "orchestra", collocations: ["school orchestra", "join an orchestra", "orchestra rehearsal"], similar: ["band", "choir"], note: "An orchestra is a group playing instruments; a choir is a group of singers." },
+      { word: "rehearsal", collocations: ["have a rehearsal", "dress rehearsal", "rehearsal before a concert"], similar: ["practice", "concert"], note: "A rehearsal is practice before a performance; a concert is the event for an audience." },
+      { word: "harmony", collocations: ["sing in harmony", "play in harmony", "beautiful harmony"], similar: ["agreement", "noise"], note: "Harmony is when musical sounds fit well together, rather than competing." }
+    ],
+    blanks: [
+      { sentenceBefore: "The school", sentenceAfter: "played several instruments together.", answer: "orchestra", studentAnswer: "choir", explanationEn: "An orchestra plays instruments; a choir sings.", explanationZh: "orchestra 演奏乐器；choir 唱歌。" },
+      { sentenceBefore: "The", sentenceAfter: "asked the musicians to listen.", answer: "conductor", studentAnswer: "drum", explanationEn: "The conductor leads the group.", explanationZh: "conductor 指挥乐队。" },
+      { sentenceBefore: "Maya played the", sentenceAfter: "with a bow.", answer: "violin", studentAnswer: "flute", explanationEn: "A violin is usually played with a bow.", explanationZh: "violin 通常用琴弓演奏。" },
+      { sentenceBefore: "Ben blew into his", sentenceAfter: "to make music.", answer: "flute", studentAnswer: "violin", explanationEn: "A flute is played by blowing air across it.", explanationZh: "flute 是吹奏的长笛。" },
+      { sentenceBefore: "A student tapped the", sentenceAfter: "to keep a beat.", answer: "drum", studentAnswer: "piano", explanationEn: "A drum is tapped or struck to make a beat.", explanationZh: "drum 敲出节拍。" },
+      { sentenceBefore: "Leo played the", sentenceAfter: "too loudly at first.", answer: "trumpet", studentAnswer: "flute", explanationEn: "The reading says Leo's trumpet was too loud.", explanationZh: "文中说 Leo 的 trumpet 起初太响。" },
+      { sentenceBefore: "They had a", sentenceAfter: "before Saturday's concert.", answer: "rehearsal", studentAnswer: "choir", explanationEn: "A rehearsal is a practice session.", explanationZh: "rehearsal 是演出前的排练。" },
+      { sentenceBefore: "The instruments sounded better in", sentenceAfter: ".", answer: "harmony", studentAnswer: "rehearsal", explanationEn: "In harmony means their sounds fit together well.", explanationZh: "in harmony 表示声音和谐。" },
+      { sentenceBefore: "The", sentenceAfter: "joined the instruments in the second piece.", answer: "piano", studentAnswer: "choir", explanationEn: "The piano is an instrument that joined the second piece.", explanationZh: "第二首加入的乐器是 piano。" },
+      { sentenceBefore: "The school", sentenceAfter: "came in to sing after the break.", answer: "choir", studentAnswer: "orchestra", explanationEn: "A choir is a group of singers.", explanationZh: "choir 是合唱团。" }
+    ],
+    corrections: [
+      { prompt: "The choir played several instruments together.", answer: "The orchestra played several instruments together.", studentAnswer: "The choir played several instruments together.", explanationEn: "An orchestra plays instruments; a choir sings.", explanationZh: "orchestra 演奏乐器；choir 合唱。", tag: "Confusing groups" },
+      { prompt: "Maya blew into her violin to make music.", answer: "Maya played her violin with a bow to make music.", studentAnswer: "Maya blew into her violin to make music.", explanationEn: "A violin is played with a bow; a flute is played by blowing.", explanationZh: "violin 用弓拉；flute 用嘴吹。", tag: "Instrument action" },
+      { prompt: "The conductor asked Leo to play the trumpet louder.", answer: "The conductor asked Leo to play the trumpet more softly.", studentAnswer: "The conductor asked Leo to play the trumpet louder.", explanationEn: "Leo's trumpet was already too loud.", explanationZh: "trumpet 已经太响，因此要轻些。", tag: "Reading evidence" },
+      { prompt: "A concert is a practice before the real event.", answer: "A rehearsal is a practice before the real event.", studentAnswer: "A concert is a practice before the real event.", explanationEn: "Rehearsal is practice; a concert is a public performance.", explanationZh: "rehearsal 是排练；concert 是正式音乐会。", tag: "Meaning" },
+      { prompt: "The piano kept the beat by being tapped at the back.", answer: "The drum kept the beat by being tapped at the back.", studentAnswer: "The piano kept the beat by being tapped at the back.", explanationEn: "The student tapped a drum at the back.", explanationZh: "后排被敲击以保持节拍的是 drum。", tag: "Reading evidence" }
+    ],
+    creativePrompt: "Use five words from today's list to describe a school music rehearsal.",
+    examples: [
+      { en: "The conductor led the orchestra during rehearsal.", zh: "指挥带领管弦乐队排练。" },
+      { en: "A violin and a flute can sound beautiful in harmony.", zh: "小提琴和长笛合奏可以非常和谐。" },
+      { en: "The choir sang while the piano played softly.", zh: "合唱团歌唱时，钢琴轻声伴奏。" }
+    ]
   }
 ];
 

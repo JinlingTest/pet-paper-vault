@@ -905,6 +905,27 @@ Worksheet route:
 
 - /papers/043
 
+### v44 - The School Orchestra - 2026-12-11
+
+Paper id: 044
+
+Recorded words:
+
+1. orchestra - 管弦乐队
+2. conductor - 指挥
+3. violin - 小提琴
+4. flute - 长笛
+5. drum - 鼓
+6. trumpet - 小号
+7. rehearsal - 排练
+8. harmony - 和声；和谐
+9. piano - 钢琴
+10. choir - 合唱团
+
+Worksheet route:
+
+- /papers/044
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

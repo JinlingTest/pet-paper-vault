@@ -483,6 +483,10 @@ PAPERS = {
         "reading": "On Tuesday, Emma went to the pharmacy with her father. She had a cough and a fever, and their doctor had given them a prescription. The pharmacist checked the prescription and asked whether Emma had any allergy. Her father explained that she was allergic to one ingredient, so the pharmacist checked the medicine carefully with the doctor. She showed them a bottle of syrup and a packet of tablets, but said they should only take the medicine the doctor had approved. She pointed to the label and explained where the written instructions were. Emma's father asked about the correct dose, and the pharmacist checked the doctor's directions before answering. They thanked her and went home to rest.",
         "words": ["pharmacy", "pharmacist", "prescription", "dose", "label", "tablet", "syrup", "allergy", "cough", "fever"],
     },
+    "044": {
+        "reading": "On Thursday afternoon, the school orchestra met for a rehearsal. Their conductor asked everyone to listen before starting. Maya played the violin, Ben played the flute, and Leo played the trumpet. At the back, a student tapped a drum to keep a steady beat. The piano joined them for the second piece. At first, the trumpet was too loud, so the conductor asked Leo to play more softly. The instruments then sounded better in harmony. After the break, the school choir came in to practise a song with the orchestra. Maya felt nervous about Saturday's concert, but the rehearsal helped her feel ready. The conductor thanked everyone for listening to one another.",
+        "words": ["orchestra", "conductor", "violin", "flute", "drum", "trumpet", "rehearsal", "harmony", "piano", "choir"],
+    },
 }
 
 
