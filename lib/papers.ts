@@ -2680,6 +2680,61 @@ export const papers: Paper[] = [
       { en: "A violin and a flute can sound beautiful in harmony.", zh: "小提琴和长笛合奏可以非常和谐。" },
       { en: "The choir sang while the piano played softly.", zh: "合唱团歌唱时，钢琴轻声伴奏。" }
     ]
+  },
+  {
+    id: "045", version: "v45", date: "2026-12-12", topic: "A Class Debate",
+    title: "English Daily Vocabulary: A Class Debate",
+    words: [
+      { word: "debate", meaning: "辩论；讨论", phonetic: "/dɪˈbeɪt/", audioUrl: "/audio/papers/045/words/debate.mp3" },
+      { word: "argument", meaning: "论点；争论", phonetic: "/ˈɑːrɡjəmənt/", audioUrl: "/audio/papers/045/words/argument.mp3" },
+      { word: "agree", meaning: "同意", phonetic: "/əˈɡriː/", audioUrl: "/audio/papers/045/words/agree.mp3" },
+      { word: "disagree", meaning: "不同意", phonetic: "/ˌdɪsəˈɡriː/", audioUrl: "/audio/papers/045/words/disagree.mp3" },
+      { word: "moderator", meaning: "主持人；协调人", phonetic: "/ˈmɑːdəreɪtər/", audioUrl: "/audio/papers/045/words/moderator.mp3" },
+      { word: "persuade", meaning: "说服", phonetic: "/pərˈsweɪd/", audioUrl: "/audio/papers/045/words/persuade.mp3" },
+      { word: "respect", meaning: "尊重", phonetic: "/rɪˈspekt/", audioUrl: "/audio/papers/045/words/respect.mp3" },
+      { word: "conclusion", meaning: "结论", phonetic: "/kənˈkluːʒən/", audioUrl: "/audio/papers/045/words/conclusion.mp3" },
+      { word: "viewpoint", meaning: "观点；看法", phonetic: "/ˈvjuːpɔɪnt/", audioUrl: "/audio/papers/045/words/viewpoint.mp3" },
+      { word: "vote", meaning: "投票；选票", phonetic: "/voʊt/", audioUrl: "/audio/papers/045/words/vote.mp3" }
+    ],
+    reading: "On Wednesday, Mia's class held a debate about whether homework should be shorter. Their teacher acted as the moderator and gave each student time to speak. Mia's argument was that shorter homework would leave more time for reading. Leo had a different viewpoint: some practice at home helped him remember new ideas. He said he could disagree with Mia while still showing respect. Neither student tried to persuade the other by shouting; they listened and asked questions instead. At the end, the moderator invited everyone to vote. More students agreed with Mia, but the class's conclusion was not that all homework should disappear. They suggested a short weekly plan that left time for both practice and reading.",
+    readingAudioUrl: "/audio/papers/045/reading.mp3",
+    questions: [
+      { question: "What was the debate about?", answer: "Whether homework should be shorter.", studentAnswer: "Whether school should close.", explanationEn: "The class discussed the length of homework.", explanationZh: "debate 的主题是作业是否应缩短。", tag: "Topic" },
+      { question: "Who acted as moderator?", answer: "Their teacher.", studentAnswer: "Mia.", explanationEn: "The teacher gave each student time to speak.", explanationZh: "老师担任 moderator。", tag: "Role" },
+      { question: "Why did Leo want some practice at home?", answer: "It helped him remember new ideas.", studentAnswer: "He did not like reading.", explanationEn: "Leo said home practice helped his memory.", explanationZh: "Leo 认为家庭练习帮助记住新知识。", tag: "Reason" },
+      { question: "How did Mia and Leo handle disagreement?", answer: "They listened and asked questions.", studentAnswer: "They shouted at each other.", explanationEn: "They showed respect by listening rather than shouting.", explanationZh: "两人互相倾听并提问，表现出 respect。", tag: "Behavior" },
+      { question: "What did the class suggest in the end?", answer: "A short weekly plan for practice and reading.", studentAnswer: "No homework of any kind.", explanationEn: "Their conclusion was a balanced weekly plan.", explanationZh: "最终 conclusion 是兼顾练习和阅读的短计划。", tag: "Conclusion" }
+    ],
+    wordStudy: [
+      { word: "argument", collocations: ["make an argument", "a strong argument", "support an argument"], similar: ["reason", "quarrel"], note: "In a debate, an argument is a reasoned point; it need not mean an angry quarrel." },
+      { word: "agree", collocations: ["agree with someone", "agree on a plan", "agree that something helps"], similar: ["accept", "disagree"], note: "Agree with a person or idea; disagree with is the opposite." },
+      { word: "conclusion", collocations: ["reach a conclusion", "draw a conclusion", "in conclusion"], similar: ["result", "viewpoint"], note: "A viewpoint is a person's position; a conclusion is a decision reached after considering ideas." }
+    ],
+    blanks: [
+      { sentenceBefore: "The class held a", sentenceAfter: "about shorter homework.", answer: "debate", studentAnswer: "vote", explanationEn: "A debate is a structured discussion.", explanationZh: "debate 是有组织的辩论。" },
+      { sentenceBefore: "Mia's main", sentenceAfter: "was about having time to read.", answer: "argument", studentAnswer: "moderator", explanationEn: "An argument is a reasoned point.", explanationZh: "argument 是支持观点的论点。" },
+      { sentenceBefore: "More students", sentenceAfter: "with Mia's idea.", answer: "agree", studentAnswer: "disagree", explanationEn: "Agree with means share the same view.", explanationZh: "agree with 表示同意。" },
+      { sentenceBefore: "Leo could", sentenceAfter: "with Mia without being rude.", answer: "disagree", studentAnswer: "agree", explanationEn: "Disagree with means have a different view.", explanationZh: "disagree with 表示看法不同。" },
+      { sentenceBefore: "The teacher was the", sentenceAfter: "and gave each student a turn.", answer: "moderator", studentAnswer: "argument", explanationEn: "A moderator manages the discussion.", explanationZh: "moderator 主持并协调讨论。" },
+      { sentenceBefore: "They tried to", sentenceAfter: "others with reasons, not shouting.", answer: "persuade", studentAnswer: "respect", explanationEn: "Persuade means convince someone.", explanationZh: "persuade 指用理由说服别人。" },
+      { sentenceBefore: "Listening to a different opinion shows", sentenceAfter: ".", answer: "respect", studentAnswer: "vote", explanationEn: "Respect means treating others well even in disagreement.", explanationZh: "respect 是尊重不同意见。" },
+      { sentenceBefore: "The class reached a", sentenceAfter: "after discussing both ideas.", answer: "conclusion", studentAnswer: "viewpoint", explanationEn: "A conclusion comes after considering arguments.", explanationZh: "conclusion 是考虑各方意见后的结论。" },
+      { sentenceBefore: "Leo's", sentenceAfter: "was different from Mia's.", answer: "viewpoint", studentAnswer: "moderator", explanationEn: "A viewpoint is a person's opinion or position.", explanationZh: "viewpoint 是个人观点。" },
+      { sentenceBefore: "At the end, the students had a", sentenceAfter: "on the proposal.", answer: "vote", studentAnswer: "debate", explanationEn: "A vote records people's choices.", explanationZh: "vote 是表达选择的投票。" }
+    ],
+    corrections: [
+      { prompt: "The moderator was Mia's reason for shorter homework.", answer: "The argument was Mia's reason for shorter homework.", studentAnswer: "The moderator was Mia's reason for shorter homework.", explanationEn: "An argument is a reasoned point; a moderator is a person who guides debate.", explanationZh: "argument 是论点；moderator 是主持人。", tag: "Meaning" },
+      { prompt: "Leo agreed with Mia because he had a different viewpoint.", answer: "Leo disagreed with Mia because he had a different viewpoint.", studentAnswer: "Leo agreed with Mia because he had a different viewpoint.", explanationEn: "A different viewpoint means they disagreed.", explanationZh: "viewpoint 不同，表示 Leo disagree。", tag: "Opposites" },
+      { prompt: "The students persuaded each other by shouting.", answer: "The students tried to persuade each other by listening and asking questions.", studentAnswer: "The students persuaded each other by shouting.", explanationEn: "The text says they did not shout.", explanationZh: "原文说他们没有喊叫，而是倾听提问。", tag: "Reading evidence" },
+      { prompt: "The viewpoint was the decision reached at the end.", answer: "The conclusion was the decision reached at the end.", studentAnswer: "The viewpoint was the decision reached at the end.", explanationEn: "A viewpoint is an individual position; a conclusion follows discussion.", explanationZh: "viewpoint 是个人看法；conclusion 是讨论后的结论。", tag: "Confusing nouns" },
+      { prompt: "The class voted to remove all homework.", answer: "The class suggested a short weekly plan for practice and reading.", studentAnswer: "The class voted to remove all homework.", explanationEn: "The passage explicitly says not all homework should disappear.", explanationZh: "原文明确说并非取消所有作业。", tag: "Reading evidence" }
+    ],
+    creativePrompt: "Use five words from today's list to describe a respectful classroom debate.",
+    examples: [
+      { en: "I can disagree with your viewpoint and still show respect.", zh: "我可以不同意你的观点，同时仍然尊重你。" },
+      { en: "The moderator asked us to support each argument.", zh: "主持人请我们为每个论点提供支持。" },
+      { en: "After the vote, the class reached a conclusion.", zh: "投票后，全班得出了结论。" }
+    ]
   }
 ];
 

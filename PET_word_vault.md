@@ -926,6 +926,27 @@ Worksheet route:
 
 - /papers/044
 
+### v45 - A Class Debate - 2026-12-12
+
+Paper id: 045
+
+Recorded words:
+
+1. debate - 辩论；讨论
+2. argument - 论点；争论
+3. agree - 同意
+4. disagree - 不同意
+5. moderator - 主持人；协调人
+6. persuade - 说服
+7. respect - 尊重
+8. conclusion - 结论
+9. viewpoint - 观点；看法
+10. vote - 投票；选票
+
+Worksheet route:
+
+- /papers/045
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

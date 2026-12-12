@@ -487,6 +487,10 @@ PAPERS = {
         "reading": "On Thursday afternoon, the school orchestra met for a rehearsal. Their conductor asked everyone to listen before starting. Maya played the violin, Ben played the flute, and Leo played the trumpet. At the back, a student tapped a drum to keep a steady beat. The piano joined them for the second piece. At first, the trumpet was too loud, so the conductor asked Leo to play more softly. The instruments then sounded better in harmony. After the break, the school choir came in to practise a song with the orchestra. Maya felt nervous about Saturday's concert, but the rehearsal helped her feel ready. The conductor thanked everyone for listening to one another.",
         "words": ["orchestra", "conductor", "violin", "flute", "drum", "trumpet", "rehearsal", "harmony", "piano", "choir"],
     },
+    "045": {
+        "reading": "On Wednesday, Mia's class held a debate about whether homework should be shorter. Their teacher acted as the moderator and gave each student time to speak. Mia's argument was that shorter homework would leave more time for reading. Leo had a different viewpoint: some practice at home helped him remember new ideas. He said he could disagree with Mia while still showing respect. Neither student tried to persuade the other by shouting; they listened and asked questions instead. At the end, the moderator invited everyone to vote. More students agreed with Mia, but the class's conclusion was not that all homework should disappear. They suggested a short weekly plan that left time for both practice and reading.",
+        "words": ["debate", "argument", "agree", "disagree", "moderator", "persuade", "respect", "conclusion", "viewpoint", "vote"],
+    },
 }
 
 
