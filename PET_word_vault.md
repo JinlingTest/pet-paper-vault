@@ -947,6 +947,27 @@ Worksheet route:
 
 - /papers/045
 
+### v46 - At the Flower Shop - 2026-12-13
+
+Paper id: 046
+
+Recorded words:
+
+1. florist - 花店店员；花艺师
+2. bouquet - 花束
+3. vase - 花瓶
+4. petal - 花瓣
+5. rose - 玫瑰
+6. tulip - 郁金香
+7. sunflower - 向日葵
+8. fragrance - 香气
+9. ribbon - 丝带
+10. blossom - 花朵；开花
+
+Worksheet route:
+
+- /papers/046
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

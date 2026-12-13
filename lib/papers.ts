@@ -2735,6 +2735,61 @@ export const papers: Paper[] = [
       { en: "The moderator asked us to support each argument.", zh: "主持人请我们为每个论点提供支持。" },
       { en: "After the vote, the class reached a conclusion.", zh: "投票后，全班得出了结论。" }
     ]
+  },
+  {
+    id: "046", version: "v46", date: "2026-12-13", topic: "At the Flower Shop",
+    title: "English Daily Vocabulary: At the Flower Shop",
+    words: [
+      { word: "florist", meaning: "花店店员；花艺师", phonetic: "/ˈflɔːrɪst/", audioUrl: "/audio/papers/046/words/florist.mp3" },
+      { word: "bouquet", meaning: "花束", phonetic: "/buːˈkeɪ/", audioUrl: "/audio/papers/046/words/bouquet.mp3" },
+      { word: "vase", meaning: "花瓶", phonetic: "/veɪs/", audioUrl: "/audio/papers/046/words/vase.mp3" },
+      { word: "petal", meaning: "花瓣", phonetic: "/ˈpetəl/", audioUrl: "/audio/papers/046/words/petal.mp3" },
+      { word: "rose", meaning: "玫瑰", phonetic: "/roʊz/", audioUrl: "/audio/papers/046/words/rose.mp3" },
+      { word: "tulip", meaning: "郁金香", phonetic: "/ˈtuːlɪp/", audioUrl: "/audio/papers/046/words/tulip.mp3" },
+      { word: "sunflower", meaning: "向日葵", phonetic: "/ˈsʌnflaʊər/", audioUrl: "/audio/papers/046/words/sunflower.mp3" },
+      { word: "fragrance", meaning: "香气", phonetic: "/ˈfreɪɡrəns/", audioUrl: "/audio/papers/046/words/fragrance.mp3" },
+      { word: "ribbon", meaning: "丝带", phonetic: "/ˈrɪbən/", audioUrl: "/audio/papers/046/words/ribbon.mp3" },
+      { word: "blossom", meaning: "花朵；开花", phonetic: "/ˈblɑːsəm/", audioUrl: "/audio/papers/046/words/blossom.mp3" }
+    ],
+    reading: "On Saturday, Lily visited a flower shop to choose a gift for her grandmother. The florist showed her a bouquet of roses and tulips, but Lily wanted one bright sunflower in the middle. The florist added it and tied the bouquet with a blue ribbon. Lily noticed a soft fragrance from the roses. One red petal had fallen onto the counter, so the florist gently moved it aside. Near the window, a branch with a pink blossom stood in a glass vase. Lily liked the vase too, but it was too heavy to carry on the bus. She bought the bouquet and asked her grandmother to put it in a vase at home. Her grandmother smiled when she saw the flowers.",
+    readingAudioUrl: "/audio/papers/046/reading.mp3",
+    questions: [
+      { question: "Who was the gift for?", answer: "Lily's grandmother.", studentAnswer: "The florist.", explanationEn: "Lily was choosing a gift for her grandmother.", explanationZh: "Lily 给奶奶挑礼物。", tag: "People" },
+      { question: "What did Lily want in the middle of the bouquet?", answer: "One bright sunflower.", studentAnswer: "A glass vase.", explanationEn: "She asked for a sunflower in the middle.", explanationZh: "bouquet 中间要放一朵 sunflower。", tag: "Detail" },
+      { question: "What colour was the ribbon?", answer: "Blue.", studentAnswer: "Red.", explanationEn: "The florist tied the bouquet with a blue ribbon.", explanationZh: "系花束的 ribbon 是蓝色。", tag: "Colour" },
+      { question: "Where was the fallen petal?", answer: "On the counter.", studentAnswer: "On the bus.", explanationEn: "One red petal fell onto the counter.", explanationZh: "红色 petal 落在柜台上。", tag: "Place" },
+      { question: "Why did Lily not buy the glass vase?", answer: "It was too heavy to carry on the bus.", studentAnswer: "It had no flowers in it.", explanationEn: "The vase was too heavy for the bus journey.", explanationZh: "vase 太重，不方便坐公交带走。", tag: "Reason" }
+    ],
+    wordStudy: [
+      { word: "bouquet", collocations: ["a bouquet of flowers", "tie a bouquet", "give a bouquet"], similar: ["bunch", "vase"], note: "A bouquet is a group of cut flowers; a vase is a container for them." },
+      { word: "petal", collocations: ["a rose petal", "soft petals", "a falling petal"], similar: ["flower part", "blossom"], note: "A petal is one part of a flower; a blossom is the whole flower on a plant." },
+      { word: "fragrance", collocations: ["a soft fragrance", "floral fragrance", "the fragrance of roses"], similar: ["scent", "colour"], note: "Fragrance is a pleasant smell, not something seen." }
+    ],
+    blanks: [
+      { sentenceBefore: "The", sentenceAfter: "arranged the flowers for Lily.", answer: "florist", studentAnswer: "vase", explanationEn: "A florist is a person who works with flowers.", explanationZh: "florist 是花艺师。" },
+      { sentenceBefore: "Lily carried a", sentenceAfter: "of flowers home.", answer: "bouquet", studentAnswer: "vase", explanationEn: "A bouquet is a group of cut flowers.", explanationZh: "bouquet 是花束。" },
+      { sentenceBefore: "Her grandmother put the flowers in a", sentenceAfter: ".", answer: "vase", studentAnswer: "ribbon", explanationEn: "A vase is a container for flowers.", explanationZh: "vase 是插花的容器。" },
+      { sentenceBefore: "One red", sentenceAfter: "fell from a flower.", answer: "petal", studentAnswer: "bouquet", explanationEn: "A petal is one soft part of a flower.", explanationZh: "petal 是一片花瓣。" },
+      { sentenceBefore: "The red", sentenceAfter: "had a pleasant smell.", answer: "rose", studentAnswer: "ribbon", explanationEn: "A rose is a flower that can have a scent.", explanationZh: "rose 是玫瑰。" },
+      { sentenceBefore: "A", sentenceAfter: "stood beside the roses in the bouquet.", answer: "tulip", studentAnswer: "vase", explanationEn: "The bouquet contained roses and tulips.", explanationZh: "花束里有 roses 和 tulips。" },
+      { sentenceBefore: "Lily chose a bright", sentenceAfter: "for the centre.", answer: "sunflower", studentAnswer: "petal", explanationEn: "A sunflower is the large bright flower she chose.", explanationZh: "中间选的是 sunflower 向日葵。" },
+      { sentenceBefore: "The roses had a soft", sentenceAfter: ".", answer: "fragrance", studentAnswer: "ribbon", explanationEn: "Fragrance means a pleasant smell.", explanationZh: "fragrance 是香气。" },
+      { sentenceBefore: "A blue", sentenceAfter: "held the flowers together.", answer: "ribbon", studentAnswer: "petal", explanationEn: "A ribbon can be tied around a bouquet.", explanationZh: "ribbon 是用来捆花束的丝带。" },
+      { sentenceBefore: "A pink", sentenceAfter: "grew on the branch.", answer: "blossom", studentAnswer: "bouquet", explanationEn: "A blossom is a flower growing on a plant.", explanationZh: "blossom 是枝头开放的花朵。" }
+    ],
+    corrections: [
+      { prompt: "The vase tied the flowers together.", answer: "The ribbon tied the flowers together.", studentAnswer: "The vase tied the flowers together.", explanationEn: "A ribbon ties flowers; a vase holds them.", explanationZh: "ribbon 捆花；vase 盛花。", tag: "Confusing nouns" },
+      { prompt: "Lily smelled the colour of the roses.", answer: "Lily smelled the fragrance of the roses.", studentAnswer: "Lily smelled the colour of the roses.", explanationEn: "Fragrance is sensed by smell; colour is seen.", explanationZh: "fragrance 用鼻子闻；colour 用眼睛看。", tag: "Senses" },
+      { prompt: "One bouquet fell from the rose onto the counter.", answer: "One petal fell from the rose onto the counter.", studentAnswer: "One bouquet fell from the rose onto the counter.", explanationEn: "A petal is one flower part; a bouquet is many cut flowers.", explanationZh: "petal 是一片花瓣；bouquet 是一束花。", tag: "Part versus group" },
+      { prompt: "Lily bought the glass vase to carry on the bus.", answer: "Lily did not buy the glass vase because it was too heavy to carry on the bus.", studentAnswer: "Lily bought the glass vase to carry on the bus.", explanationEn: "The vase was too heavy, so Lily bought only the bouquet.", explanationZh: "vase 太重，Lily 只买了 bouquet。", tag: "Reading evidence" },
+      { prompt: "A blossom is the blue material tied around flowers.", answer: "A ribbon is the blue material tied around flowers.", studentAnswer: "A blossom is the blue material tied around flowers.", explanationEn: "A ribbon is fabric; a blossom is a flower on a plant.", explanationZh: "ribbon 是丝带；blossom 是花朵。", tag: "Meaning" }
+    ],
+    creativePrompt: "Use five words from today's list to describe a gift from a flower shop.",
+    examples: [
+      { en: "The florist tied the bouquet with a blue ribbon.", zh: "花艺师用蓝色丝带系好花束。" },
+      { en: "A rose petal fell beside the vase.", zh: "一片玫瑰花瓣落在花瓶旁。" },
+      { en: "The sunflower added colour, and the roses had a soft fragrance.", zh: "向日葵增添色彩，玫瑰散发淡淡香气。" }
+    ]
   }
 ];
 

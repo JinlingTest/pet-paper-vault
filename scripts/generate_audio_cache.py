@@ -491,6 +491,10 @@ PAPERS = {
         "reading": "On Wednesday, Mia's class held a debate about whether homework should be shorter. Their teacher acted as the moderator and gave each student time to speak. Mia's argument was that shorter homework would leave more time for reading. Leo had a different viewpoint: some practice at home helped him remember new ideas. He said he could disagree with Mia while still showing respect. Neither student tried to persuade the other by shouting; they listened and asked questions instead. At the end, the moderator invited everyone to vote. More students agreed with Mia, but the class's conclusion was not that all homework should disappear. They suggested a short weekly plan that left time for both practice and reading.",
         "words": ["debate", "argument", "agree", "disagree", "moderator", "persuade", "respect", "conclusion", "viewpoint", "vote"],
     },
+    "046": {
+        "reading": "On Saturday, Lily visited a flower shop to choose a gift for her grandmother. The florist showed her a bouquet of roses and tulips, but Lily wanted one bright sunflower in the middle. The florist added it and tied the bouquet with a blue ribbon. Lily noticed a soft fragrance from the roses. One red petal had fallen onto the counter, so the florist gently moved it aside. Near the window, a branch with a pink blossom stood in a glass vase. Lily liked the vase too, but it was too heavy to carry on the bus. She bought the bouquet and asked her grandmother to put it in a vase at home. Her grandmother smiled when she saw the flowers.",
+        "words": ["florist", "bouquet", "vase", "petal", "rose", "tulip", "sunflower", "fragrance", "ribbon", "blossom"],
+    },
 }
 
 
