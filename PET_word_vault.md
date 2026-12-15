@@ -968,6 +968,27 @@ Worksheet route:
 
 - /papers/046
 
+### v47 - At the Shoe Shop - 2026-12-15
+
+Paper id: 047
+
+Recorded words:
+
+1. shoe - 鞋
+2. shoelace - 鞋带
+3. sole - 鞋底
+4. heel - 脚跟；鞋跟
+5. pair - 一双；一对
+6. sneaker - 运动鞋
+7. boot - 靴子
+8. sandal - 凉鞋
+9. leather - 皮革
+10. mirror - 镜子
+
+Worksheet route:
+
+- /papers/047
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

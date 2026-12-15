@@ -2790,6 +2790,61 @@ export const papers: Paper[] = [
       { en: "A rose petal fell beside the vase.", zh: "一片玫瑰花瓣落在花瓶旁。" },
       { en: "The sunflower added colour, and the roses had a soft fragrance.", zh: "向日葵增添色彩，玫瑰散发淡淡香气。" }
     ]
+  },
+  {
+    id: "047", version: "v47", date: "2026-12-15", topic: "At the Shoe Shop",
+    title: "English Daily Vocabulary: At the Shoe Shop",
+    words: [
+      { word: "shoe", meaning: "鞋", phonetic: "/ʃuː/", audioUrl: "/audio/papers/047/words/shoe.mp3" },
+      { word: "shoelace", meaning: "鞋带", phonetic: "/ˈʃuːleɪs/", audioUrl: "/audio/papers/047/words/shoelace.mp3" },
+      { word: "sole", meaning: "鞋底", phonetic: "/soʊl/", audioUrl: "/audio/papers/047/words/sole.mp3" },
+      { word: "heel", meaning: "脚跟；鞋跟", phonetic: "/hiːl/", audioUrl: "/audio/papers/047/words/heel.mp3" },
+      { word: "pair", meaning: "一双；一对", phonetic: "/per/", audioUrl: "/audio/papers/047/words/pair.mp3" },
+      { word: "sneaker", meaning: "运动鞋", phonetic: "/ˈsniːkər/", audioUrl: "/audio/papers/047/words/sneaker.mp3" },
+      { word: "boot", meaning: "靴子", phonetic: "/buːt/", audioUrl: "/audio/papers/047/words/boot.mp3" },
+      { word: "sandal", meaning: "凉鞋", phonetic: "/ˈsændəl/", audioUrl: "/audio/papers/047/words/sandal.mp3" },
+      { word: "leather", meaning: "皮革", phonetic: "/ˈleðər/", audioUrl: "/audio/papers/047/words/leather.mp3" },
+      { word: "mirror", meaning: "镜子", phonetic: "/ˈmɪrər/", audioUrl: "/audio/papers/047/words/mirror.mp3" }
+    ],
+    reading: "On Saturday, Anna and her father visited a shoe shop because her old sneakers were too small. Anna wanted a new pair for school. The assistant brought a blue sneaker in two sizes and asked her to try both shoes on. Anna tied each shoelace and walked around the shop. One shoe felt loose at the heel, so she tried the smaller pair. She checked the sole to see whether it would be comfortable on wet paths. In the mirror, she liked the blue colour. Nearby, her father looked at a leather boot for winter, while Anna's little brother admired a light sandal for summer. Anna chose the smaller pair of sneakers and thanked the assistant for helping her compare them.",
+    readingAudioUrl: "/audio/papers/047/reading.mp3",
+    questions: [
+      { question: "Why did Anna need new shoes?", answer: "Her old sneakers were too small.", studentAnswer: "She lost her boots.", explanationEn: "The first sentence says her sneakers were too small.", explanationZh: "原来的 sneakers 太小。", tag: "Reason" },
+      { question: "What did Anna do before walking around?", answer: "She tied each shoelace.", studentAnswer: "She bought a sandal.", explanationEn: "She tied the laces before testing the shoes.", explanationZh: "走动试穿前她系好每根 shoelace。", tag: "Sequence" },
+      { question: "Why did Anna try a smaller pair?", answer: "One shoe was loose at the heel.", studentAnswer: "The sole had a hole.", explanationEn: "A loose heel led her to try a smaller pair.", explanationZh: "一只鞋的 heel 太松，因此试更小的一双。", tag: "Reason" },
+      { question: "What was Anna's father looking at?", answer: "A leather boot for winter.", studentAnswer: "A summer sandal.", explanationEn: "Her father looked at a leather boot.", explanationZh: "父亲看的是冬季 leather boot。", tag: "Detail" },
+      { question: "Which shoes did Anna choose?", answer: "The smaller pair of blue sneakers.", studentAnswer: "The larger pair of boots.", explanationEn: "She chose the smaller pair of sneakers.", explanationZh: "Anna 选了较小的一双蓝色 sneakers。", tag: "Conclusion" }
+    ],
+    wordStudy: [
+      { word: "pair", collocations: ["a pair of shoes", "a new pair", "two pairs of boots"], similar: ["two matching things", "single shoe"], note: "A pair means two matching items; one shoe is not a pair." },
+      { word: "sole", collocations: ["shoe sole", "rubber sole", "check the sole"], similar: ["bottom", "heel"], note: "The sole is the bottom of a shoe; the heel is its back part or the back of the foot." },
+      { word: "sneaker", collocations: ["a pair of sneakers", "blue sneakers", "wear sneakers to school"], similar: ["trainer", "boot"], note: "A sneaker is a casual sports shoe; a boot usually covers the ankle or more of the leg." }
+    ],
+    blanks: [
+      { sentenceBefore: "Anna tried on one blue", sentenceAfter: "first.", answer: "shoe", studentAnswer: "pair", explanationEn: "One item is a shoe, not a pair.", explanationZh: "一只用 shoe；一双用 pair。" },
+      { sentenceBefore: "She tied each", sentenceAfter: "before walking.", answer: "shoelace", studentAnswer: "sole", explanationEn: "A shoelace is tied to keep a shoe on the foot.", explanationZh: "系的是 shoelace 鞋带。" },
+      { sentenceBefore: "She checked the", sentenceAfter: "under the shoe.", answer: "sole", studentAnswer: "heel", explanationEn: "The sole is the bottom part of a shoe.", explanationZh: "sole 是鞋底。" },
+      { sentenceBefore: "The shoe was loose at the back of her foot, near the", sentenceAfter: ".", answer: "heel", studentAnswer: "sole", explanationEn: "The heel is at the back of the foot.", explanationZh: "heel 位于脚后跟。" },
+      { sentenceBefore: "She bought a", sentenceAfter: "of sneakers for school.", answer: "pair", studentAnswer: "shoe", explanationEn: "A pair contains two matching shoes.", explanationZh: "pair of sneakers 是一双运动鞋。" },
+      { sentenceBefore: "A", sentenceAfter: "is a comfortable sports-style shoe.", answer: "sneaker", studentAnswer: "boot", explanationEn: "A sneaker is a sports-style shoe.", explanationZh: "sneaker 是运动鞋。" },
+      { sentenceBefore: "Her father chose a winter", sentenceAfter: "that covered his ankle.", answer: "boot", studentAnswer: "sandal", explanationEn: "A boot covers more of the foot and ankle.", explanationZh: "boot 是覆盖脚踝的靴子。" },
+      { sentenceBefore: "Her brother liked an open summer", sentenceAfter: ".", answer: "sandal", studentAnswer: "boot", explanationEn: "A sandal is an open shoe for warm weather.", explanationZh: "sandal 是敞开的夏季凉鞋。" },
+      { sentenceBefore: "The winter boot was made of", sentenceAfter: ".", answer: "leather", studentAnswer: "mirror", explanationEn: "Leather is a material used to make shoes.", explanationZh: "leather 是制作鞋子的皮革。" },
+      { sentenceBefore: "Anna looked in the", sentenceAfter: "to see the blue shoes.", answer: "mirror", studentAnswer: "sole", explanationEn: "A mirror shows how the shoes look.", explanationZh: "mirror 是照鞋子的镜子。" }
+    ],
+    corrections: [
+      { prompt: "Anna tied each sole before walking.", answer: "Anna tied each shoelace before walking.", studentAnswer: "Anna tied each sole before walking.", explanationEn: "A shoelace is tied; the sole is underneath the shoe.", explanationZh: "shoelace 可以系；sole 是鞋底。", tag: "Confusing parts" },
+      { prompt: "One sneaker is a pair of shoes.", answer: "Two matching sneakers are a pair of shoes.", studentAnswer: "One sneaker is a pair of shoes.", explanationEn: "A pair has two matching items.", explanationZh: "pair 必须有两个配套物品。", tag: "Quantity" },
+      { prompt: "Her father chose an open sandal for winter.", answer: "Her father looked at a leather boot for winter.", studentAnswer: "Her father chose an open sandal for winter.", explanationEn: "The father looked at a winter boot; the brother liked the sandal.", explanationZh: "父亲看 winter boot；弟弟喜欢 sandal。", tag: "Reading evidence" },
+      { prompt: "Anna looked in the leather to check the blue colour.", answer: "Anna looked in the mirror to check the blue colour.", studentAnswer: "Anna looked in the leather to check the blue colour.", explanationEn: "A mirror reflects an image; leather is a material.", explanationZh: "mirror 映照外观；leather 是材料。", tag: "Meaning" },
+      { prompt: "Anna chose the larger pair because the smaller heel was loose.", answer: "Anna chose the smaller pair because the other shoe was loose at the heel.", studentAnswer: "Anna chose the larger pair because the smaller heel was loose.", explanationEn: "A loose heel made her choose the smaller pair.", explanationZh: "鞋跟松，所以 Anna 选较小的一双。", tag: "Reading evidence" }
+    ],
+    creativePrompt: "Use five words from today's list to describe trying on shoes in a shop.",
+    examples: [
+      { en: "I tied the shoelaces on my new pair of sneakers.", zh: "我系好了新运动鞋的鞋带。" },
+      { en: "The sole felt firm, but the heel was loose.", zh: "鞋底很结实，但鞋跟有些松。" },
+      { en: "I looked in the mirror while trying on the leather boot.", zh: "试穿皮靴时，我照了照镜子。" }
+    ]
   }
 ];
 

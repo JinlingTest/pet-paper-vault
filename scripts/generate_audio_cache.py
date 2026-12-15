@@ -495,6 +495,10 @@ PAPERS = {
         "reading": "On Saturday, Lily visited a flower shop to choose a gift for her grandmother. The florist showed her a bouquet of roses and tulips, but Lily wanted one bright sunflower in the middle. The florist added it and tied the bouquet with a blue ribbon. Lily noticed a soft fragrance from the roses. One red petal had fallen onto the counter, so the florist gently moved it aside. Near the window, a branch with a pink blossom stood in a glass vase. Lily liked the vase too, but it was too heavy to carry on the bus. She bought the bouquet and asked her grandmother to put it in a vase at home. Her grandmother smiled when she saw the flowers.",
         "words": ["florist", "bouquet", "vase", "petal", "rose", "tulip", "sunflower", "fragrance", "ribbon", "blossom"],
     },
+    "047": {
+        "reading": "On Saturday, Anna and her father visited a shoe shop because her old sneakers were too small. Anna wanted a new pair for school. The assistant brought a blue sneaker in two sizes and asked her to try both shoes on. Anna tied each shoelace and walked around the shop. One shoe felt loose at the heel, so she tried the smaller pair. She checked the sole to see whether it would be comfortable on wet paths. In the mirror, she liked the blue colour. Nearby, her father looked at a leather boot for winter, while Anna's little brother admired a light sandal for summer. Anna chose the smaller pair of sneakers and thanked the assistant for helping her compare them.",
+        "words": ["shoe", "shoelace", "sole", "heel", "pair", "sneaker", "boot", "sandal", "leather", "mirror"],
+    },
 }
 
 
