@@ -2845,6 +2845,61 @@ export const papers: Paper[] = [
       { en: "The sole felt firm, but the heel was loose.", zh: "鞋底很结实，但鞋跟有些松。" },
       { en: "I looked in the mirror while trying on the leather boot.", zh: "试穿皮靴时，我照了照镜子。" }
     ]
+  },
+  {
+    id: "048", version: "v48", date: "2026-12-18", topic: "The School Chess Club",
+    title: "English Daily Vocabulary: The School Chess Club",
+    words: [
+      { word: "chess", meaning: "国际象棋", phonetic: "/tʃes/", audioUrl: "/audio/papers/048/words/chess.mp3" },
+      { word: "board", meaning: "棋盘；板", phonetic: "/bɔːrd/", audioUrl: "/audio/papers/048/words/board.mp3" },
+      { word: "piece", meaning: "棋子；一件", phonetic: "/piːs/", audioUrl: "/audio/papers/048/words/piece.mp3" },
+      { word: "pawn", meaning: "兵（国际象棋）", phonetic: "/pɔːn/", audioUrl: "/audio/papers/048/words/pawn.mp3" },
+      { word: "bishop", meaning: "象（国际象棋）", phonetic: "/ˈbɪʃəp/", audioUrl: "/audio/papers/048/words/bishop.mp3" },
+      { word: "rook", meaning: "车（国际象棋）", phonetic: "/rʊk/", audioUrl: "/audio/papers/048/words/rook.mp3" },
+      { word: "strategy", meaning: "策略", phonetic: "/ˈstrætədʒi/", audioUrl: "/audio/papers/048/words/strategy.mp3" },
+      { word: "opponent", meaning: "对手", phonetic: "/əˈpoʊnənt/", audioUrl: "/audio/papers/048/words/opponent.mp3" },
+      { word: "move", meaning: "一步棋；移动", phonetic: "/muːv/", audioUrl: "/audio/papers/048/words/move.mp3" },
+      { word: "draw", meaning: "平局；画画", phonetic: "/drɔː/", audioUrl: "/audio/papers/048/words/draw.mp3" }
+    ],
+    reading: "On Monday, Ben joined the school chess club. The teacher put a board on the table and helped everyone arrange each piece. She showed Ben how a pawn usually moves forward, while a bishop travels diagonally and a rook travels in straight lines. Ben's opponent was Maya, who had played before. Ben wanted to make his first move quickly, but Maya suggested looking at the whole board first. Ben chose a simple strategy: keep his pieces safe while making space for his bishop. During the game, he lost a pawn but learnt from the mistake. Neither player won before the club ended, so they agreed to call the game a draw. Ben said he would return next week to practise.",
+    readingAudioUrl: "/audio/papers/048/reading.mp3",
+    questions: [
+      { question: "When did Ben join the chess club?", answer: "On Monday.", studentAnswer: "On Friday.", explanationEn: "The first sentence says Monday.", explanationZh: "开头写的是周一。", tag: "Time" },
+      { question: "How does a bishop travel?", answer: "Diagonally.", studentAnswer: "Only in straight lines.", explanationEn: "The teacher contrasted the bishop's diagonal path with the rook's straight lines.", explanationZh: "bishop 斜着走；rook 走直线。", tag: "Contrast" },
+      { question: "Who was Ben's opponent?", answer: "Maya.", studentAnswer: "The teacher.", explanationEn: "Maya played against Ben.", explanationZh: "Ben 的 opponent 是 Maya。", tag: "People" },
+      { question: "What was Ben's strategy?", answer: "Keep his pieces safe while making space for his bishop.", studentAnswer: "Move every piece as fast as possible.", explanationEn: "He planned to protect pieces and make room for the bishop.", explanationZh: "他的 strategy 是保护棋子，并给 bishop 腾位置。", tag: "Plan" },
+      { question: "Why did they call the game a draw?", answer: "Neither player won before the club ended.", studentAnswer: "Ben refused to play.", explanationEn: "No one won before time ran out.", explanationZh: "俱乐部结束时无人获胜，所以算 draw。", tag: "Reason" }
+    ],
+    wordStudy: [
+      { word: "piece", collocations: ["a chess piece", "move a piece", "protect your pieces"], similar: ["figure", "board"], note: "A piece is one object used in the game; the board is the surface on which pieces move." },
+      { word: "move", collocations: ["make a move", "a good move", "move a pawn"], similar: ["step", "strategy"], note: "A move is one action in a game; a strategy is a wider plan covering several moves." },
+      { word: "draw", collocations: ["end in a draw", "call it a draw", "a close draw"], similar: ["tie", "win"], note: "In games, a draw means neither side wins; draw can also mean make a picture." }
+    ],
+    blanks: [
+      { sentenceBefore: "Ben joined the school", sentenceAfter: "club.", answer: "chess", studentAnswer: "board", explanationEn: "Chess is the name of the game.", explanationZh: "chess 是国际象棋这个游戏。" },
+      { sentenceBefore: "The teacher placed the", sentenceAfter: "on the table.", answer: "board", studentAnswer: "piece", explanationEn: "A chess board is the surface for the game.", explanationZh: "board 是棋盘。" },
+      { sentenceBefore: "Each chess", sentenceAfter: "has its own role.", answer: "piece", studentAnswer: "board", explanationEn: "A piece is an individual item on the board.", explanationZh: "piece 是单个棋子。" },
+      { sentenceBefore: "Ben lost one", sentenceAfter: "during the game.", answer: "pawn", studentAnswer: "board", explanationEn: "The reading says Ben lost a pawn.", explanationZh: "原文说 Ben 失去了一个 pawn。" },
+      { sentenceBefore: "The", sentenceAfter: "travels diagonally.", answer: "bishop", studentAnswer: "rook", explanationEn: "A bishop moves diagonally.", explanationZh: "bishop 沿斜线走。" },
+      { sentenceBefore: "The", sentenceAfter: "travels in straight lines.", answer: "rook", studentAnswer: "bishop", explanationEn: "A rook moves along ranks or files, in straight lines.", explanationZh: "rook 沿横线或竖线走。" },
+      { sentenceBefore: "Ben's", sentenceAfter: "was to keep his pieces safe.", answer: "strategy", studentAnswer: "move", explanationEn: "A strategy is an overall plan.", explanationZh: "strategy 是总体计划。" },
+      { sentenceBefore: "Maya was Ben's", sentenceAfter: "in the game.", answer: "opponent", studentAnswer: "bishop", explanationEn: "An opponent is the person you play against.", explanationZh: "opponent 是比赛对手。" },
+      { sentenceBefore: "Ben thought before making his first", sentenceAfter: ".", answer: "move", studentAnswer: "draw", explanationEn: "A move is one action in a game.", explanationZh: "move 是走的一步棋。" },
+      { sentenceBefore: "Neither player won, so the game was a", sentenceAfter: ".", answer: "draw", studentAnswer: "strategy", explanationEn: "A draw is a game without a winner.", explanationZh: "draw 指双方未分胜负的平局。" }
+    ],
+    corrections: [
+      { prompt: "The board is one small object that moves across the pieces.", answer: "A piece is one small object that moves across the board.", studentAnswer: "The board is one small object that moves across the pieces.", explanationEn: "Pieces move on the board, not the other way around.", explanationZh: "piece 在 board 上移动。", tag: "Part versus surface" },
+      { prompt: "The rook moved diagonally while the bishop moved in straight lines.", answer: "The bishop moved diagonally while the rook moved in straight lines.", studentAnswer: "The rook moved diagonally while the bishop moved in straight lines.", explanationEn: "The bishop moves diagonally; the rook moves straight.", explanationZh: "bishop 走斜线；rook 走直线。", tag: "Confusing pieces" },
+      { prompt: "Maya was Ben's strategy during the game.", answer: "Maya was Ben's opponent during the game.", studentAnswer: "Maya was Ben's strategy during the game.", explanationEn: "An opponent is a person; a strategy is a plan.", explanationZh: "opponent 是人；strategy 是计划。", tag: "Meaning" },
+      { prompt: "Ben won the game before the club ended.", answer: "Neither player won before the club ended, so it was a draw.", studentAnswer: "Ben won the game before the club ended.", explanationEn: "The reading says the game ended in a draw.", explanationZh: "原文写的是 draw，无人获胜。", tag: "Reading evidence" },
+      { prompt: "Ben's first move was his whole long-term plan.", answer: "Ben's strategy was his whole long-term plan.", studentAnswer: "Ben's first move was his whole long-term plan.", explanationEn: "A move is one action; a strategy is a wider plan.", explanationZh: "move 是一步；strategy 是整体计划。", tag: "Confusing nouns" }
+    ],
+    creativePrompt: "Use five words from today's list to describe a thoughtful chess game.",
+    examples: [
+      { en: "I looked at the board before making my first move.", zh: "走第一步棋前，我先看了看棋盘。" },
+      { en: "My opponent moved a bishop, so I protected my pawn.", zh: "对手走象后，我保护了自己的兵。" },
+      { en: "The game ended in a draw, but I learnt a new strategy.", zh: "比赛以平局结束，但我学到了一种新策略。" }
+    ]
   }
 ];
 

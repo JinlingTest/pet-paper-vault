@@ -989,6 +989,27 @@ Worksheet route:
 
 - /papers/047
 
+### v48 - The School Chess Club - 2026-12-18
+
+Paper id: 048
+
+Recorded words:
+
+1. chess - 国际象棋
+2. board - 棋盘；板
+3. piece - 棋子；一件
+4. pawn - 兵（国际象棋）
+5. bishop - 象（国际象棋）
+6. rook - 车（国际象棋）
+7. strategy - 策略
+8. opponent - 对手
+9. move - 一步棋；移动
+10. draw - 平局；画画
+
+Worksheet route:
+
+- /papers/048
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

@@ -499,6 +499,10 @@ PAPERS = {
         "reading": "On Saturday, Anna and her father visited a shoe shop because her old sneakers were too small. Anna wanted a new pair for school. The assistant brought a blue sneaker in two sizes and asked her to try both shoes on. Anna tied each shoelace and walked around the shop. One shoe felt loose at the heel, so she tried the smaller pair. She checked the sole to see whether it would be comfortable on wet paths. In the mirror, she liked the blue colour. Nearby, her father looked at a leather boot for winter, while Anna's little brother admired a light sandal for summer. Anna chose the smaller pair of sneakers and thanked the assistant for helping her compare them.",
         "words": ["shoe", "shoelace", "sole", "heel", "pair", "sneaker", "boot", "sandal", "leather", "mirror"],
     },
+    "048": {
+        "reading": "On Monday, Ben joined the school chess club. The teacher put a board on the table and helped everyone arrange each piece. She showed Ben how a pawn usually moves forward, while a bishop travels diagonally and a rook travels in straight lines. Ben's opponent was Maya, who had played before. Ben wanted to make his first move quickly, but Maya suggested looking at the whole board first. Ben chose a simple strategy: keep his pieces safe while making space for his bishop. During the game, he lost a pawn but learnt from the mistake. Neither player won before the club ended, so they agreed to call the game a draw. Ben said he would return next week to practise.",
+        "words": ["chess", "board", "piece", "pawn", "bishop", "rook", "strategy", "opponent", "move", "draw"],
+    },
 }
 
 
