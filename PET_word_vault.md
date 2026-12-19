@@ -1010,6 +1010,27 @@ Worksheet route:
 
 - /papers/048
 
+### v49 - The School Charity Sale - 2026-12-19
+
+Paper id: 049
+
+Recorded words:
+
+1. charity - 慈善机构；慈善活动
+2. donation - 捐赠；捐款
+3. stall - 摊位
+4. handmade - 手工制作的
+5. bargain - 便宜货；讨价还价
+6. change - 找零；变化
+7. coin - 硬币
+8. budget - 预算
+9. collect - 收集
+10. raise - 筹集；提高
+
+Worksheet route:
+
+- /papers/049
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

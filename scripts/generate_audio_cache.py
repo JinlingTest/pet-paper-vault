@@ -503,6 +503,10 @@ PAPERS = {
         "reading": "On Monday, Ben joined the school chess club. The teacher put a board on the table and helped everyone arrange each piece. She showed Ben how a pawn usually moves forward, while a bishop travels diagonally and a rook travels in straight lines. Ben's opponent was Maya, who had played before. Ben wanted to make his first move quickly, but Maya suggested looking at the whole board first. Ben chose a simple strategy: keep his pieces safe while making space for his bishop. During the game, he lost a pawn but learnt from the mistake. Neither player won before the club ended, so they agreed to call the game a draw. Ben said he would return next week to practise.",
         "words": ["chess", "board", "piece", "pawn", "bishop", "rook", "strategy", "opponent", "move", "draw"],
     },
+    "049": {
+        "reading": "On Friday, Mia's class held a charity sale in the school hall. Their aim was to raise money for new library books. Mia and Ben ran a stall with handmade bookmarks and small cakes. Mia had a budget of ten pounds for buying materials, so she kept each cost in a notebook. A visitor called the bookmarks a bargain because they were useful and inexpensive. When the visitor paid with a large note, Ben counted out the correct change, including two coins. Another classmate stood by a box to collect each donation. By the end of the afternoon, the class had raised enough money for several books. The teacher thanked everyone for helping and said they would share the final amount after checking the records.",
+        "words": ["charity", "donation", "stall", "handmade", "bargain", "change", "coin", "budget", "collect", "raise"],
+    },
 }
 
 

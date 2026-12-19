@@ -2900,6 +2900,61 @@ export const papers: Paper[] = [
       { en: "My opponent moved a bishop, so I protected my pawn.", zh: "对手走象后，我保护了自己的兵。" },
       { en: "The game ended in a draw, but I learnt a new strategy.", zh: "比赛以平局结束，但我学到了一种新策略。" }
     ]
+  },
+  {
+    id: "049", version: "v49", date: "2026-12-19", topic: "The School Charity Sale",
+    title: "English Daily Vocabulary: The School Charity Sale",
+    words: [
+      { word: "charity", meaning: "慈善机构；慈善活动", phonetic: "/ˈtʃærəti/", audioUrl: "/audio/papers/049/words/charity.mp3" },
+      { word: "donation", meaning: "捐赠；捐款", phonetic: "/doʊˈneɪʃən/", audioUrl: "/audio/papers/049/words/donation.mp3" },
+      { word: "stall", meaning: "摊位", phonetic: "/stɔːl/", audioUrl: "/audio/papers/049/words/stall.mp3" },
+      { word: "handmade", meaning: "手工制作的", phonetic: "/ˌhændˈmeɪd/", audioUrl: "/audio/papers/049/words/handmade.mp3" },
+      { word: "bargain", meaning: "便宜货；讨价还价", phonetic: "/ˈbɑːrɡən/", audioUrl: "/audio/papers/049/words/bargain.mp3" },
+      { word: "change", meaning: "找零；变化", phonetic: "/tʃeɪndʒ/", audioUrl: "/audio/papers/049/words/change.mp3" },
+      { word: "coin", meaning: "硬币", phonetic: "/kɔɪn/", audioUrl: "/audio/papers/049/words/coin.mp3" },
+      { word: "budget", meaning: "预算", phonetic: "/ˈbʌdʒɪt/", audioUrl: "/audio/papers/049/words/budget.mp3" },
+      { word: "collect", meaning: "收集", phonetic: "/kəˈlekt/", audioUrl: "/audio/papers/049/words/collect.mp3" },
+      { word: "raise", meaning: "筹集；提高", phonetic: "/reɪz/", audioUrl: "/audio/papers/049/words/raise.mp3" }
+    ],
+    reading: "On Friday, Mia's class held a charity sale in the school hall. Their aim was to raise money for new library books. Mia and Ben ran a stall with handmade bookmarks and small cakes. Mia had a budget of ten pounds for buying materials, so she kept each cost in a notebook. A visitor called the bookmarks a bargain because they were useful and inexpensive. When the visitor paid with a large note, Ben counted out the correct change, including two coins. Another classmate stood by a box to collect each donation. By the end of the afternoon, the class had raised enough money for several books. The teacher thanked everyone for helping and said they would share the final amount after checking the records.",
+    readingAudioUrl: "/audio/papers/049/reading.mp3",
+    questions: [
+      { question: "What did the class want to raise money for?", answer: "New library books.", studentAnswer: "A new sports field.", explanationEn: "The aim was to buy new library books.", explanationZh: "筹款是为了买新的图书馆书籍。", tag: "Purpose" },
+      { question: "What did Mia and Ben sell?", answer: "Handmade bookmarks and small cakes.", studentAnswer: "Old shoes and coats.", explanationEn: "Their stall offered bookmarks and cakes.", explanationZh: "stall 卖手工书签和小蛋糕。", tag: "Detail" },
+      { question: "What was Mia's budget for materials?", answer: "Ten pounds.", studentAnswer: "Twenty pounds.", explanationEn: "The passage gives a ten-pound budget.", explanationZh: "材料的 budget 是十英镑。", tag: "Number" },
+      { question: "Why did the visitor call the bookmarks a bargain?", answer: "They were useful and inexpensive.", studentAnswer: "They were very old.", explanationEn: "Useful and inexpensive goods can be called a bargain.", explanationZh: "书签实用又不贵，因此是 bargain。", tag: "Reason" },
+      { question: "Why did the teacher not announce the final amount yet?", answer: "The records still needed checking.", studentAnswer: "No money had been collected.", explanationEn: "She said they would share it after checking the records.", explanationZh: "老师要先核对记录，再公布最终金额。", tag: "Sequence" }
+    ],
+    wordStudy: [
+      { word: "donation", collocations: ["make a donation", "collect donations", "a small donation"], similar: ["gift", "payment"], note: "A donation is given to help a cause; a payment buys something." },
+      { word: "change", collocations: ["give change", "count the change", "correct change"], similar: ["money returned", "coin"], note: "In shopping, change is money returned after paying more than the price; a coin is one type of money." },
+      { word: "raise", collocations: ["raise money", "raise funds", "raise a question"], similar: ["collect", "increase"], note: "Raise money means gather it for a purpose; collect can mean gather many things, including donations." }
+    ],
+    blanks: [
+      { sentenceBefore: "The class held a", sentenceAfter: "sale to help the library.", answer: "charity", studentAnswer: "stall", explanationEn: "Charity describes helping a cause.", explanationZh: "charity sale 是慈善义卖。" },
+      { sentenceBefore: "A classmate put each", sentenceAfter: "in a box.", answer: "donation", studentAnswer: "bargain", explanationEn: "A donation is money or goods given to help.", explanationZh: "donation 是捐款或捐物。" },
+      { sentenceBefore: "Mia and Ben sold things at their", sentenceAfter: ".", answer: "stall", studentAnswer: "budget", explanationEn: "A stall is a place where goods are sold.", explanationZh: "stall 是摊位。" },
+      { sentenceBefore: "The bookmarks were", sentenceAfter: "by the students.", answer: "handmade", studentAnswer: "change", explanationEn: "Handmade means made by hand.", explanationZh: "handmade 指手工制作。" },
+      { sentenceBefore: "The cheap, useful bookmarks were a", sentenceAfter: ".", answer: "bargain", studentAnswer: "donation", explanationEn: "A bargain is something bought for a good price.", explanationZh: "bargain 是价格划算的东西。" },
+      { sentenceBefore: "Ben gave the visitor the correct", sentenceAfter: "after payment.", answer: "change", studentAnswer: "budget", explanationEn: "Change is money returned after a purchase.", explanationZh: "change 是付款后的找零。" },
+      { sentenceBefore: "Ben counted each", sentenceAfter: "carefully.", answer: "coin", studentAnswer: "stall", explanationEn: "A coin is a small piece of metal money.", explanationZh: "coin 是硬币。" },
+      { sentenceBefore: "Mia had a ten-pound", sentenceAfter: "for materials.", answer: "budget", studentAnswer: "change", explanationEn: "A budget is a spending limit or plan.", explanationZh: "budget 是预算。" },
+      { sentenceBefore: "A classmate helped", sentenceAfter: "donations.", answer: "collect", studentAnswer: "raise", explanationEn: "Collect donations means gather them together.", explanationZh: "collect donations 是收集捐款。" },
+      { sentenceBefore: "The class hoped to", sentenceAfter: "money for books.", answer: "raise", studentAnswer: "change", explanationEn: "Raise money means gather funds for a purpose.", explanationZh: "raise money 是为目标筹款。" }
+    ],
+    corrections: [
+      { prompt: "Mia's stall was a ten-pound spending plan.", answer: "Mia's budget was a ten-pound spending plan.", studentAnswer: "Mia's stall was a ten-pound spending plan.", explanationEn: "A budget is a spending plan; a stall is where goods are sold.", explanationZh: "budget 是预算；stall 是摊位。", tag: "Confusing nouns" },
+      { prompt: "Ben gave a budget back to the visitor after payment.", answer: "Ben gave change back to the visitor after payment.", studentAnswer: "Ben gave a budget back to the visitor after payment.", explanationEn: "Change is money returned after paying.", explanationZh: "付款后返还的是 change。", tag: "Meaning" },
+      { prompt: "The bookmarks were handmade because a factory made them.", answer: "The bookmarks were handmade because students made them by hand.", studentAnswer: "The bookmarks were handmade because a factory made them.", explanationEn: "Handmade means made by people using their hands.", explanationZh: "handmade 表示学生亲手制作。", tag: "Meaning" },
+      { prompt: "The visitor called the bookmarks a bargain because they were expensive.", answer: "The visitor called the bookmarks a bargain because they were inexpensive and useful.", studentAnswer: "The visitor called the bookmarks a bargain because they were expensive.", explanationEn: "A bargain has a good price.", explanationZh: "bargain 指价格划算，不是昂贵。", tag: "Reading evidence" },
+      { prompt: "The class raised money for new sports equipment.", answer: "The class raised money for new library books.", studentAnswer: "The class raised money for new sports equipment.", explanationEn: "The stated purpose was new library books.", explanationZh: "筹款目标是图书馆新书。", tag: "Reading evidence" }
+    ],
+    creativePrompt: "Use five words from today's list to plan a small class charity sale.",
+    examples: [
+      { en: "We sold handmade bookmarks at a small stall.", zh: "我们在小摊位出售手工书签。" },
+      { en: "Count the coins and give the correct change.", zh: "数清硬币，给出正确的找零。" },
+      { en: "Our budget helped us raise money for the library.", zh: "预算帮助我们为图书馆筹款。" }
+    ]
   }
 ];
 
