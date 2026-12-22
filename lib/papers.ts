@@ -2955,6 +2955,61 @@ export const papers: Paper[] = [
       { en: "Count the coins and give the correct change.", zh: "数清硬币，给出正确的找零。" },
       { en: "Our budget helped us raise money for the library.", zh: "预算帮助我们为图书馆筹款。" }
     ]
+  },
+  {
+    id: "050", version: "v50", date: "2026-12-22", topic: "A Pottery Workshop",
+    title: "English Daily Vocabulary: A Pottery Workshop",
+    words: [
+      { word: "craft", meaning: "手工艺；制作", phonetic: "/kræft/", audioUrl: "/audio/papers/050/words/craft.mp3" },
+      { word: "clay", meaning: "黏土", phonetic: "/kleɪ/", audioUrl: "/audio/papers/050/words/clay.mp3" },
+      { word: "pottery", meaning: "陶艺；陶器", phonetic: "/ˈpɑːtəri/", audioUrl: "/audio/papers/050/words/pottery.mp3" },
+      { word: "potter", meaning: "陶艺师", phonetic: "/ˈpɑːtər/", audioUrl: "/audio/papers/050/words/potter.mp3" },
+      { word: "kiln", meaning: "陶窑", phonetic: "/kɪln/", audioUrl: "/audio/papers/050/words/kiln.mp3" },
+      { word: "glaze", meaning: "釉；上釉", phonetic: "/ɡleɪz/", audioUrl: "/audio/papers/050/words/glaze.mp3" },
+      { word: "apron", meaning: "围裙", phonetic: "/ˈeɪprən/", audioUrl: "/audio/papers/050/words/apron.mp3" },
+      { word: "texture", meaning: "质地；纹理", phonetic: "/ˈtekstʃər/", audioUrl: "/audio/papers/050/words/texture.mp3" },
+      { word: "pattern", meaning: "图案；模式", phonetic: "/ˈpætərn/", audioUrl: "/audio/papers/050/words/pattern.mp3" },
+      { word: "shape", meaning: "形状；塑形", phonetic: "/ʃeɪp/", audioUrl: "/audio/papers/050/words/shape.mp3" }
+    ],
+    reading: "On Saturday, Nora attended a pottery workshop with her aunt. A potter welcomed the group and gave each person an apron to protect their clothes. She explained that pottery is a craft made with clay. Nora pressed the soft clay into the shape of a small bowl. She used a wooden tool to make a leaf pattern on the outside and liked its rough texture. The potter said the bowl needed to dry before she could add a blue glaze. After that, only the potter would put it in the hot kiln. Nora could not take the bowl home that day, but the potter promised to send a message when it was ready. Nora washed her hands and thanked her aunt for the lesson.",
+    readingAudioUrl: "/audio/papers/050/reading.mp3",
+    questions: [
+      { question: "Who went with Nora to the workshop?", answer: "Her aunt.", studentAnswer: "Her teacher.", explanationEn: "Nora attended with her aunt.", explanationZh: "陪 Nora 去的是她的姑姨。", tag: "People" },
+      { question: "Why did the potter give everyone an apron?", answer: "To protect their clothes.", studentAnswer: "To carry the bowls home.", explanationEn: "The apron kept clay off their clothing.", explanationZh: "apron 用来保护衣服。", tag: "Purpose" },
+      { question: "What shape did Nora make?", answer: "A small bowl.", studentAnswer: "A large vase.", explanationEn: "She shaped the clay into a small bowl.", explanationZh: "Nora 用 clay 做了小碗。", tag: "Detail" },
+      { question: "What pattern did Nora make?", answer: "A leaf pattern.", studentAnswer: "A star pattern.", explanationEn: "She made a leaf pattern on the outside.", explanationZh: "碗外面是叶子 pattern。", tag: "Detail" },
+      { question: "Why could Nora not take the bowl home that day?", answer: "It still needed to dry, be glazed and go in the kiln.", studentAnswer: "She did not like the texture.", explanationEn: "The bowl needed more steps before it was ready.", explanationZh: "碗还需晾干、上 glaze、进 kiln。", tag: "Sequence" }
+    ],
+    wordStudy: [
+      { word: "pottery", collocations: ["make pottery", "pottery workshop", "pottery class"], similar: ["ceramics", "potter"], note: "Pottery is the craft or objects; a potter is the person who makes them." },
+      { word: "texture", collocations: ["rough texture", "smooth texture", "feel the texture"], similar: ["surface feel", "pattern"], note: "Texture is how a surface feels; a pattern is a repeated visual design." },
+      { word: "shape", collocations: ["shape the clay", "bowl shape", "change the shape"], similar: ["form", "pattern"], note: "Shape is the form of an object; pattern is decoration on its surface." }
+    ],
+    blanks: [
+      { sentenceBefore: "Pottery is a", sentenceAfter: "people can learn by making things.", answer: "craft", studentAnswer: "kiln", explanationEn: "A craft is a skill of making things by hand.", explanationZh: "craft 是手工制作技艺。" },
+      { sentenceBefore: "Nora pressed soft", sentenceAfter: "into a bowl.", answer: "clay", studentAnswer: "glaze", explanationEn: "Clay is shaped before it is fired.", explanationZh: "clay 是制作陶器的黏土。" },
+      { sentenceBefore: "The workshop taught the craft of", sentenceAfter: ".", answer: "pottery", studentAnswer: "potter", explanationEn: "Pottery is the craft; a potter is a person.", explanationZh: "pottery 是陶艺；potter 是陶艺师。" },
+      { sentenceBefore: "The", sentenceAfter: "guided the group through the lesson.", answer: "potter", studentAnswer: "pottery", explanationEn: "A potter is a person who makes pottery.", explanationZh: "potter 是制作陶器的人。" },
+      { sentenceBefore: "Only the potter placed the bowl in the hot", sentenceAfter: ".", answer: "kiln", studentAnswer: "apron", explanationEn: "A kiln heats pottery at a high temperature.", explanationZh: "kiln 是高温烧制陶器的窑。" },
+      { sentenceBefore: "The potter planned to add blue", sentenceAfter: "after the bowl dried.", answer: "glaze", studentAnswer: "clay", explanationEn: "Glaze is a coating added to pottery.", explanationZh: "glaze 是陶器表面的釉。" },
+      { sentenceBefore: "Nora wore an", sentenceAfter: "to protect her clothes.", answer: "apron", studentAnswer: "kiln", explanationEn: "An apron covers clothing during messy work.", explanationZh: "apron 是保护衣服的围裙。" },
+      { sentenceBefore: "The bowl's surface had a rough", sentenceAfter: ".", answer: "texture", studentAnswer: "pattern", explanationEn: "Texture describes how a surface feels.", explanationZh: "texture 描述表面的触感。" },
+      { sentenceBefore: "Nora made a leaf", sentenceAfter: "on the outside.", answer: "pattern", studentAnswer: "texture", explanationEn: "A pattern is a decorative design.", explanationZh: "pattern 是装饰图案。" },
+      { sentenceBefore: "Nora formed the clay into the", sentenceAfter: "of a bowl.", answer: "shape", studentAnswer: "glaze", explanationEn: "Shape means the form of an object.", explanationZh: "shape 是物品的形状。" }
+    ],
+    corrections: [
+      { prompt: "The pottery welcomed the class and taught them.", answer: "The potter welcomed the class and taught them.", studentAnswer: "The pottery welcomed the class and taught them.", explanationEn: "A potter is a person; pottery is the craft or objects.", explanationZh: "potter 是人；pottery 是陶艺。", tag: "Person versus craft" },
+      { prompt: "Nora wore a kiln to protect her clothes.", answer: "Nora wore an apron to protect her clothes.", studentAnswer: "Nora wore a kiln to protect her clothes.", explanationEn: "An apron is worn; a kiln is a hot oven for pottery.", explanationZh: "apron 可穿戴；kiln 是高温陶窑。", tag: "Meaning" },
+      { prompt: "The bowl's rough pattern was how it felt.", answer: "The bowl's rough texture was how it felt.", studentAnswer: "The bowl's rough pattern was how it felt.", explanationEn: "Texture is touch; pattern is a visual design.", explanationZh: "texture 是触感；pattern 是图案。", tag: "Confusing nouns" },
+      { prompt: "Nora added the glaze before the bowl dried.", answer: "The potter planned to add the glaze after the bowl dried.", studentAnswer: "Nora added the glaze before the bowl dried.", explanationEn: "The potter said drying came before glazing.", explanationZh: "先晾干，再由 potter 上 glaze。", tag: "Sequence" },
+      { prompt: "Nora took the finished bowl home on Saturday.", answer: "Nora could not take the bowl home on Saturday because it was not finished.", studentAnswer: "Nora took the finished bowl home on Saturday.", explanationEn: "The bowl needed drying, glazing and firing first.", explanationZh: "碗还没完成，周六不能带回家。", tag: "Reading evidence" }
+    ],
+    creativePrompt: "Use five words from today's list to describe making a small clay bowl.",
+    examples: [
+      { en: "The potter helped me shape the clay.", zh: "陶艺师帮我给黏土塑形。" },
+      { en: "I made a leaf pattern and felt its rough texture.", zh: "我做了叶子图案，并摸了摸粗糙的纹理。" },
+      { en: "The bowl needed glaze before the potter fired it in the kiln.", zh: "陶艺师把碗送进窑烧制前，需要先上釉。" }
+    ]
   }
 ];
 

@@ -1031,6 +1031,27 @@ Worksheet route:
 
 - /papers/049
 
+### v50 - A Pottery Workshop - 2026-12-22
+
+Paper id: 050
+
+Recorded words:
+
+1. craft - 手工艺；制作
+2. clay - 黏土
+3. pottery - 陶艺；陶器
+4. potter - 陶艺师
+5. kiln - 陶窑
+6. glaze - 釉；上釉
+7. apron - 围裙
+8. texture - 质地；纹理
+9. pattern - 图案；模式
+10. shape - 形状；塑形
+
+Worksheet route:
+
+- /papers/050
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

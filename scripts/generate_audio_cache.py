@@ -507,6 +507,10 @@ PAPERS = {
         "reading": "On Friday, Mia's class held a charity sale in the school hall. Their aim was to raise money for new library books. Mia and Ben ran a stall with handmade bookmarks and small cakes. Mia had a budget of ten pounds for buying materials, so she kept each cost in a notebook. A visitor called the bookmarks a bargain because they were useful and inexpensive. When the visitor paid with a large note, Ben counted out the correct change, including two coins. Another classmate stood by a box to collect each donation. By the end of the afternoon, the class had raised enough money for several books. The teacher thanked everyone for helping and said they would share the final amount after checking the records.",
         "words": ["charity", "donation", "stall", "handmade", "bargain", "change", "coin", "budget", "collect", "raise"],
     },
+    "050": {
+        "reading": "On Saturday, Nora attended a pottery workshop with her aunt. A potter welcomed the group and gave each person an apron to protect their clothes. She explained that pottery is a craft made with clay. Nora pressed the soft clay into the shape of a small bowl. She used a wooden tool to make a leaf pattern on the outside and liked its rough texture. The potter said the bowl needed to dry before she could add a blue glaze. After that, only the potter would put it in the hot kiln. Nora could not take the bowl home that day, but the potter promised to send a message when it was ready. Nora washed her hands and thanked her aunt for the lesson.",
+        "words": ["craft", "clay", "pottery", "potter", "kiln", "glaze", "apron", "texture", "pattern", "shape"],
+    },
 }
 
 
