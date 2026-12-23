@@ -511,6 +511,10 @@ PAPERS = {
         "reading": "On Saturday, Nora attended a pottery workshop with her aunt. A potter welcomed the group and gave each person an apron to protect their clothes. She explained that pottery is a craft made with clay. Nora pressed the soft clay into the shape of a small bowl. She used a wooden tool to make a leaf pattern on the outside and liked its rough texture. The potter said the bowl needed to dry before she could add a blue glaze. After that, only the potter would put it in the hot kiln. Nora could not take the bowl home that day, but the potter promised to send a message when it was ready. Nora washed her hands and thanked her aunt for the lesson.",
         "words": ["craft", "clay", "pottery", "potter", "kiln", "glaze", "apron", "texture", "pattern", "shape"],
     },
+    "051": {
+        "reading": "On Monday, Sam and his mother reached the airport security checkpoint early. An officer welcomed them and explained the screening process at that airport. Sam put his small bag in a tray, which moved along a belt into a scanner. The officer asked him to place a metal key in the tray too. His mother showed the officer a bottle of liquid from her bag and followed the instructions she was given. Sam then walked past a detector. It made a sound, so the officer calmly asked him to check his pockets. Sam found another small metal coin and placed it in a tray. After the check, they collected their things and thanked the officer. Sam was glad they had left enough time before their flight.",
+        "words": ["security", "scanner", "tray", "belt", "metal", "liquid", "officer", "screening", "checkpoint", "detector"],
+    },
 }
 
 

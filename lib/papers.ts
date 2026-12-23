@@ -3010,6 +3010,61 @@ export const papers: Paper[] = [
       { en: "I made a leaf pattern and felt its rough texture.", zh: "我做了叶子图案，并摸了摸粗糙的纹理。" },
       { en: "The bowl needed glaze before the potter fired it in the kiln.", zh: "陶艺师把碗送进窑烧制前，需要先上釉。" }
     ]
+  },
+  {
+    id: "051", version: "v51", date: "2026-12-23", topic: "At Airport Security",
+    title: "English Daily Vocabulary: At Airport Security",
+    words: [
+      { word: "security", meaning: "安检；安全", phonetic: "/sɪˈkjʊrəti/", audioUrl: "/audio/papers/051/words/security.mp3" },
+      { word: "scanner", meaning: "扫描仪", phonetic: "/ˈskænər/", audioUrl: "/audio/papers/051/words/scanner.mp3" },
+      { word: "tray", meaning: "托盘", phonetic: "/treɪ/", audioUrl: "/audio/papers/051/words/tray.mp3" },
+      { word: "belt", meaning: "传送带；腰带", phonetic: "/belt/", audioUrl: "/audio/papers/051/words/belt.mp3" },
+      { word: "metal", meaning: "金属", phonetic: "/ˈmetəl/", audioUrl: "/audio/papers/051/words/metal.mp3" },
+      { word: "liquid", meaning: "液体", phonetic: "/ˈlɪkwɪd/", audioUrl: "/audio/papers/051/words/liquid.mp3" },
+      { word: "officer", meaning: "工作人员；官员", phonetic: "/ˈɔːfɪsər/", audioUrl: "/audio/papers/051/words/officer.mp3" },
+      { word: "screening", meaning: "安检；筛查", phonetic: "/ˈskriːnɪŋ/", audioUrl: "/audio/papers/051/words/screening.mp3" },
+      { word: "checkpoint", meaning: "检查站", phonetic: "/ˈtʃekpɔɪnt/", audioUrl: "/audio/papers/051/words/checkpoint.mp3" },
+      { word: "detector", meaning: "探测器", phonetic: "/dɪˈtektər/", audioUrl: "/audio/papers/051/words/detector.mp3" }
+    ],
+    reading: "On Monday, Sam and his mother reached the airport security checkpoint early. An officer welcomed them and explained the screening process at that airport. Sam put his small bag in a tray, which moved along a belt into a scanner. The officer asked him to place a metal key in the tray too. His mother showed the officer a bottle of liquid from her bag and followed the instructions she was given. Sam then walked past a detector. It made a sound, so the officer calmly asked him to check his pockets. Sam found another small metal coin and placed it in a tray. After the check, they collected their things and thanked the officer. Sam was glad they had left enough time before their flight.",
+    readingAudioUrl: "/audio/papers/051/reading.mp3",
+    questions: [
+      { question: "Where did Sam and his mother go first?", answer: "To the airport security checkpoint.", studentAnswer: "To the airport cafe.", explanationEn: "They reached the checkpoint early.", explanationZh: "他们先到 security checkpoint。", tag: "Place" },
+      { question: "Where did Sam put his small bag?", answer: "In a tray.", studentAnswer: "In his pocket.", explanationEn: "The bag went in a tray on the belt.", explanationZh: "小包放进 tray。", tag: "Detail" },
+      { question: "What did his mother show the officer?", answer: "A bottle of liquid.", studentAnswer: "A metal key.", explanationEn: "His mother showed the liquid bottle; Sam handled the key.", explanationZh: "母亲向 officer 展示的是一瓶 liquid。", tag: "People" },
+      { question: "Why did the detector make a sound?", answer: "Sam had a metal coin in his pocket.", studentAnswer: "The scanner was broken.", explanationEn: "Sam found a metal coin after the detector sounded.", explanationZh: "Sam 口袋里还有 metal coin。", tag: "Cause" },
+      { question: "What did they do after the check?", answer: "They collected their things and thanked the officer.", studentAnswer: "They left their bag behind.", explanationEn: "The last part says they took their belongings and thanked the officer.", explanationZh: "安检后他们取回物品并感谢 officer。", tag: "Sequence" }
+    ],
+    wordStudy: [
+      { word: "security", collocations: ["airport security", "security check", "security officer"], similar: ["safety", "screening"], note: "Security is protection or the people and process that provide it; screening is one checking process." },
+      { word: "scanner", collocations: ["bag scanner", "go through a scanner", "scanner image"], similar: ["detector", "camera"], note: "A scanner creates an image or reads an item; a detector notices the presence of something such as metal." },
+      { word: "tray", collocations: ["put it in a tray", "plastic tray", "collect the tray"], similar: ["container", "belt"], note: "A tray holds items; a belt moves them along." }
+    ],
+    blanks: [
+      { sentenceBefore: "Sam reached airport", sentenceAfter: "early.", answer: "security", studentAnswer: "liquid", explanationEn: "Airport security is the checking area and process.", explanationZh: "airport security 是机场安检。" },
+      { sentenceBefore: "The bag entered a", sentenceAfter: "that checked it.", answer: "scanner", studentAnswer: "tray", explanationEn: "A scanner checks an item; a tray holds it.", explanationZh: "scanner 扫描物品；tray 装物品。" },
+      { sentenceBefore: "Sam placed his bag in a", sentenceAfter: ".", answer: "tray", studentAnswer: "detector", explanationEn: "A tray is a shallow container for items.", explanationZh: "tray 是放物品的托盘。" },
+      { sentenceBefore: "The tray moved along a", sentenceAfter: ".", answer: "belt", studentAnswer: "scanner", explanationEn: "A moving belt transports the tray.", explanationZh: "belt 传送托盘。" },
+      { sentenceBefore: "The key and coin were made of", sentenceAfter: ".", answer: "metal", studentAnswer: "liquid", explanationEn: "Keys and coins can be metal objects.", explanationZh: "钥匙和硬币是 metal 金属物品。" },
+      { sentenceBefore: "His mother showed a bottle of", sentenceAfter: "to the officer.", answer: "liquid", studentAnswer: "metal", explanationEn: "Liquid is something that flows, such as water.", explanationZh: "liquid 是液体。" },
+      { sentenceBefore: "The", sentenceAfter: "explained the process to Sam.", answer: "officer", studentAnswer: "checkpoint", explanationEn: "An officer is a person working there.", explanationZh: "officer 是工作人员。" },
+      { sentenceBefore: "The airport", sentenceAfter: "included checking their bags.", answer: "screening", studentAnswer: "belt", explanationEn: "Screening is the checking process.", explanationZh: "screening 是检查过程。" },
+      { sentenceBefore: "They entered the security", sentenceAfter: "before their flight.", answer: "checkpoint", studentAnswer: "detector", explanationEn: "A checkpoint is a place where checks happen.", explanationZh: "checkpoint 是检查站点。" },
+      { sentenceBefore: "The", sentenceAfter: "made a sound when Sam passed it.", answer: "detector", studentAnswer: "tray", explanationEn: "A detector can notice metal and make a sound.", explanationZh: "detector 可以探测金属并发声。" }
+    ],
+    corrections: [
+      { prompt: "The scanner carried the tray along the moving line.", answer: "The belt carried the tray along the moving line.", studentAnswer: "The scanner carried the tray along the moving line.", explanationEn: "The belt moves trays; the scanner checks items.", explanationZh: "belt 传送；scanner 检查。", tag: "Confusing equipment" },
+      { prompt: "Sam placed the bag inside the officer.", answer: "Sam placed the bag inside the tray.", studentAnswer: "Sam placed the bag inside the officer.", explanationEn: "A tray holds items; an officer is a person.", explanationZh: "tray 放物品；officer 是人。", tag: "Meaning" },
+      { prompt: "The liquid coin made the detector sound.", answer: "The metal coin made the detector sound.", studentAnswer: "The liquid coin made the detector sound.", explanationEn: "The coin was metal, not liquid.", explanationZh: "硬币是 metal，不是 liquid。", tag: "Word choice" },
+      { prompt: "A checkpoint is the person who explains screening.", answer: "An officer is the person who explains screening.", studentAnswer: "A checkpoint is the person who explains screening.", explanationEn: "An officer is a person; a checkpoint is a place.", explanationZh: "officer 是人；checkpoint 是地点。", tag: "Person versus place" },
+      { prompt: "Sam left his bag at the checkpoint after the check.", answer: "Sam collected his bag after the check.", studentAnswer: "Sam left his bag at the checkpoint after the check.", explanationEn: "They collected their things before leaving.", explanationZh: "安检后他们取回了物品。", tag: "Reading evidence" }
+    ],
+    creativePrompt: "Use five words from today's list to describe a calm airport security check.",
+    examples: [
+      { en: "The officer showed us where to put the tray.", zh: "工作人员告诉我们托盘放在哪里。" },
+      { en: "The belt carried our bags into the scanner.", zh: "传送带把我们的包送进扫描仪。" },
+      { en: "Sam found a metal coin after the detector sounded.", zh: "探测器响后，Sam 找到一枚金属硬币。" }
+    ]
   }
 ];
 

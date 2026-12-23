@@ -1052,6 +1052,27 @@ Worksheet route:
 
 - /papers/050
 
+### v51 - At Airport Security - 2026-12-23
+
+Paper id: 051
+
+Recorded words:
+
+1. security - 安检；安全
+2. scanner - 扫描仪
+3. tray - 托盘
+4. belt - 传送带；腰带
+5. metal - 金属
+6. liquid - 液体
+7. officer - 工作人员；官员
+8. screening - 安检；筛查
+9. checkpoint - 检查站
+10. detector - 探测器
+
+Worksheet route:
+
+- /papers/051
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.
