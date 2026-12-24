@@ -1073,6 +1073,27 @@ Worksheet route:
 
 - /papers/051
 
+### v52 - A Ferry Voyage - 2026-12-24
+
+Paper id: 052
+
+Recorded words:
+
+1. ferry - 渡轮
+2. dock - 码头；停靠
+3. captain - 船长
+4. sail - 航行；帆
+5. deck - 甲板
+6. anchor - 锚
+7. port - 港口
+8. boat - 小船
+9. seasick - 晕船的
+10. voyage - 航程
+
+Worksheet route:
+
+- /papers/052
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

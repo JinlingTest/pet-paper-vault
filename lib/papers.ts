@@ -3065,6 +3065,60 @@ export const papers: Paper[] = [
       { en: "The belt carried our bags into the scanner.", zh: "传送带把我们的包送进扫描仪。" },
       { en: "Sam found a metal coin after the detector sounded.", zh: "探测器响后，Sam 找到一枚金属硬币。" }
     ]
+  },
+  {
+    id: "052", version: "v52", date: "2026-12-24", topic: "A Ferry Voyage",
+    title: "English Daily Vocabulary: A Ferry Voyage",
+    words: [
+      { word: "ferry", meaning: "渡轮", phonetic: "/ˈferi/" },
+      { word: "dock", meaning: "码头；停靠", phonetic: "/dɑːk/" },
+      { word: "captain", meaning: "船长", phonetic: "/ˈkæptɪn/" },
+      { word: "sail", meaning: "航行；帆", phonetic: "/seɪl/" },
+      { word: "deck", meaning: "甲板", phonetic: "/dek/" },
+      { word: "anchor", meaning: "锚", phonetic: "/ˈæŋkər/" },
+      { word: "port", meaning: "港口", phonetic: "/pɔːrt/" },
+      { word: "boat", meaning: "小船", phonetic: "/boʊt/" },
+      { word: "seasick", meaning: "晕船的", phonetic: "/ˈsiːsɪk/" },
+      { word: "voyage", meaning: "航程", phonetic: "/ˈvɔɪɪdʒ/" }
+    ],
+    reading: "On Sunday, Ella and her father took a ferry across the bay. They arrived at the dock early and watched a small fishing boat leave the port. When everyone was on board, the captain announced that the ferry was ready to sail. Ella stood on the upper deck with her father and watched the shore grow smaller. She saw an anchor near the front of the ferry, but it stayed in place during the trip. Halfway across, Ella felt a little seasick, so she sat down inside and looked at a fixed point on the wall. Her father stayed beside her. The voyage lasted forty minutes. By the time they reached the other side, Ella felt better and was ready to explore the town.",
+    questions: [
+      { question: "Where did Ella and her father arrive early?", answer: "At the dock.", studentAnswer: "At the town library.", explanationEn: "They reached the dock before boarding the ferry.", explanationZh: "他们提前到达 dock 码头。", tag: "Place" },
+      { question: "What did they watch leave the port?", answer: "A small fishing boat.", studentAnswer: "A large plane.", explanationEn: "The small fishing boat left the port.", explanationZh: "离开 port 的是一艘小 fishing boat。", tag: "Detail" },
+      { question: "Who announced that the ferry was ready to sail?", answer: "The captain.", studentAnswer: "Ella.", explanationEn: "The captain made the announcement.", explanationZh: "宣布准备 sail 的是 captain。", tag: "People" },
+      { question: "What did Ella do when she felt seasick?", answer: "She sat down inside and looked at a fixed point.", studentAnswer: "She went onto the deck alone.", explanationEn: "Ella went inside and sat down while her father stayed with her.", explanationZh: "Ella 晕船后进船舱坐下，父亲陪着她。", tag: "Sequence" },
+      { question: "How long did the voyage last?", answer: "Forty minutes.", studentAnswer: "Four hours.", explanationEn: "The passage gives a forty-minute voyage.", explanationZh: "voyage 持续了四十分钟。", tag: "Time" }
+    ],
+    wordStudy: [
+      { word: "ferry", collocations: ["take a ferry", "ferry across the bay", "ferry terminal"], similar: ["boat", "ship"], note: "A ferry carries people or vehicles on a regular route; boat is a more general word." },
+      { word: "port", collocations: ["leave the port", "busy port", "port town"], similar: ["harbour", "dock"], note: "A port is an area where ships arrive and leave; a dock is a particular place where one can stop." },
+      { word: "voyage", collocations: ["a short voyage", "sea voyage", "begin a voyage"], similar: ["journey", "sail"], note: "A voyage is a journey by sea; sail is the action of travelling on water." }
+    ],
+    blanks: [
+      { sentenceBefore: "Ella and her father crossed the bay on a", sentenceAfter: ".", answer: "ferry", studentAnswer: "dock", explanationEn: "A ferry carries passengers across water.", explanationZh: "ferry 是载客过水的渡轮。" },
+      { sentenceBefore: "They waited at the", sentenceAfter: "before boarding.", answer: "dock", studentAnswer: "deck", explanationEn: "A dock is where a boat stops to load passengers.", explanationZh: "dock 是登船的码头。" },
+      { sentenceBefore: "The", sentenceAfter: "announced that the ferry was ready.", answer: "captain", studentAnswer: "anchor", explanationEn: "A captain leads the vessel.", explanationZh: "captain 是船长。" },
+      { sentenceBefore: "The ferry was ready to", sentenceAfter: "across the bay.", answer: "sail", studentAnswer: "dock", explanationEn: "Sail means travel on water.", explanationZh: "sail 是在水上航行。" },
+      { sentenceBefore: "Ella stood on the upper", sentenceAfter: "and watched the shore.", answer: "deck", studentAnswer: "dock", explanationEn: "A deck is a floor area on a ship.", explanationZh: "deck 是船上的甲板。" },
+      { sentenceBefore: "The heavy", sentenceAfter: "stayed in place during the trip.", answer: "anchor", studentAnswer: "captain", explanationEn: "An anchor is used to hold a vessel in place when lowered.", explanationZh: "anchor 是锚；航行时没有放下。" },
+      { sentenceBefore: "A fishing boat left the", sentenceAfter: "early.", answer: "port", studentAnswer: "deck", explanationEn: "A port is a place ships arrive and depart.", explanationZh: "port 是船舶进出的港口。" },
+      { sentenceBefore: "They saw a small fishing", sentenceAfter: ".", answer: "boat", studentAnswer: "voyage", explanationEn: "A boat is a vessel on water.", explanationZh: "boat 是小船。" },
+      { sentenceBefore: "Ella sat down because she felt", sentenceAfter: ".", answer: "seasick", studentAnswer: "sail", explanationEn: "Seasick means feeling unwell on a boat.", explanationZh: "seasick 表示晕船不舒服。" },
+      { sentenceBefore: "The sea", sentenceAfter: "lasted forty minutes.", answer: "voyage", studentAnswer: "port", explanationEn: "A voyage is a journey on water.", explanationZh: "voyage 是海上航程。" }
+    ],
+    corrections: [
+      { prompt: "The deck was the place where they boarded from land.", answer: "The dock was the place where they boarded from land.", studentAnswer: "The deck was the place where they boarded from land.", explanationEn: "The dock is on shore; the deck is part of the ferry.", explanationZh: "dock 在岸边；deck 在船上。", tag: "Confusing places" },
+      { prompt: "The anchor told passengers they were ready to sail.", answer: "The captain told passengers they were ready to sail.", studentAnswer: "The anchor told passengers they were ready to sail.", explanationEn: "A captain is a person; an anchor is equipment.", explanationZh: "captain 是船长；anchor 是锚。", tag: "Person versus object" },
+      { prompt: "Ella and her father travelled across the bay on a dock.", answer: "Ella and her father travelled across the bay on a ferry.", studentAnswer: "Ella and her father travelled across the bay on a dock.", explanationEn: "A ferry moves across water; a dock stays on shore.", explanationZh: "ferry 过海湾；dock 固定在岸边。", tag: "Meaning" },
+      { prompt: "Ella felt seasick for the whole voyage and never felt better.", answer: "Ella felt a little seasick halfway across but felt better by the end.", studentAnswer: "Ella felt seasick for the whole voyage and never felt better.", explanationEn: "She improved before the ferry arrived.", explanationZh: "Ella 中途 seasick，抵达时已经好转。", tag: "Reading evidence" },
+      { prompt: "The fishing boat left the deck early.", answer: "The fishing boat left the port early.", studentAnswer: "The fishing boat left the deck early.", explanationEn: "A boat leaves a port, not another vessel's deck in this story.", explanationZh: "小船离开的是 port 港口。", tag: "Reading evidence" }
+    ],
+    creativePrompt: "Use five words from today's list to describe a short trip by ferry.",
+    examples: [
+      { en: "We waited at the dock before taking the ferry.", zh: "我们在码头等待，然后乘上渡轮。" },
+      { en: "The captain told us when the boat would sail.", zh: "船长告诉我们小船何时启航。" },
+      { en: "I stood on the deck during the short voyage.", zh: "短暂航程中我站在甲板上。" }
+    ]
   }
 ];
 

@@ -53,7 +53,8 @@ const topicZh: Record<string, string> = {
   "048": "校园国际象棋社",
   "049": "校园义卖",
   "050": "陶艺课",
-  "051": "机场安检"
+  "051": "机场安检",
+  "052": "渡轮旅行"
 };
 
 export const metadata = {
