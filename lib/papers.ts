@@ -3119,6 +3119,60 @@ export const papers: Paper[] = [
       { en: "The captain told us when the boat would sail.", zh: "船长告诉我们小船何时启航。" },
       { en: "I stood on the deck during the short voyage.", zh: "短暂航程中我站在甲板上。" }
     ]
+  },
+  {
+    id: "053", version: "v53", date: "2026-12-25", topic: "At the Lost Property Office",
+    title: "English Daily Vocabulary: At the Lost Property Office",
+    words: [
+      { word: "wallet", meaning: "钱包", phonetic: "/ˈwɑːlɪt/" },
+      { word: "owner", meaning: "主人；所有者", phonetic: "/ˈoʊnər/" },
+      { word: "identify", meaning: "认出；确认身份", phonetic: "/aɪˈdentɪfaɪ/" },
+      { word: "contact", meaning: "联系", phonetic: "/ˈkɑːntækt/" },
+      { word: "belongings", meaning: "随身物品", phonetic: "/bɪˈlɔːŋɪŋz/" },
+      { word: "claim", meaning: "认领；声称", phonetic: "/kleɪm/" },
+      { word: "valuable", meaning: "贵重的；有价值的", phonetic: "/ˈvæljuəbəl/" },
+      { word: "report", meaning: "报告；报失", phonetic: "/rɪˈpɔːrt/" },
+      { word: "description", meaning: "描述", phonetic: "/dɪˈskrɪpʃən/" },
+      { word: "proof", meaning: "证明；证据", phonetic: "/pruːf/" }
+    ],
+    reading: "After school, Maya noticed that her wallet was missing. She checked her belongings, then went to the lost property office. She gave the assistant a description: the wallet was green and had a small star on it. The assistant said someone had found a green wallet in the library. Before Maya could claim it, the assistant asked her to identify two things inside it. Maya named her bus card and a photograph of her dog. That was enough proof that she was the owner. The assistant wrote a short report and asked Maya for a phone number so the school could contact her if anything else was found. Maya was pleased to get her wallet back. She decided to keep valuable things in a zipped pocket from then on.",
+    questions: [
+      { question: "Where did Maya go after checking her belongings?", answer: "To the lost property office.", studentAnswer: "To the bus station.", explanationEn: "She went to the lost property office at school.", explanationZh: "她去的是学校的失物招领处。", tag: "Place" },
+      { question: "What did the wallet look like?", answer: "It was green with a small star on it.", studentAnswer: "It was blue with a flower.", explanationEn: "Maya described a green wallet with a star.", explanationZh: "她的 description 是绿色、带一颗小星星。", tag: "Detail" },
+      { question: "Where had someone found the wallet?", answer: "In the library.", studentAnswer: "In the classroom.", explanationEn: "The assistant said it had been found in the library.", explanationZh: "钱包是在图书馆被发现的。", tag: "Place" },
+      { question: "What did Maya name to prove the wallet was hers?", answer: "Her bus card and a photograph of her dog.", studentAnswer: "Her keys and a ticket.", explanationEn: "She identified two things inside: a bus card and a dog photograph.", explanationZh: "她说出了里面的公交卡和狗的照片，作为 proof。", tag: "Evidence" },
+      { question: "How would Maya keep valuable things in future?", answer: "In a zipped pocket.", studentAnswer: "On the library table.", explanationEn: "At the end, she decided to use a zipped pocket.", explanationZh: "最后她决定把贵重物品放进带拉链的口袋。", tag: "Conclusion" }
+    ],
+    wordStudy: [
+      { word: "claim", collocations: ["claim a lost item", "claim your bag", "make a claim"], similar: ["collect", "say something is yours"], note: "Claim means say an item belongs to you and ask for it back; collect only means take it away." },
+      { word: "proof", collocations: ["proof of ownership", "show proof", "enough proof"], similar: ["evidence", "description"], note: "Proof supports a claim; a description tells what something looks like but may not prove ownership." },
+      { word: "contact", collocations: ["contact a parent", "contact by phone", "contact details"], similar: ["call", "reach"], note: "Contact covers calling, writing, or messaging; call specifically means using a phone or voice." }
+    ],
+    blanks: [
+      { sentenceBefore: "Maya could not find her", sentenceAfter: "after school.", answer: "wallet", studentAnswer: "proof", explanationEn: "A wallet holds small items such as cards.", explanationZh: "wallet 是钱包。" },
+      { sentenceBefore: "Maya was the", sentenceAfter: "of the green wallet.", answer: "owner", studentAnswer: "report", explanationEn: "The owner is the person something belongs to.", explanationZh: "owner 是物品的主人。" },
+      { sentenceBefore: "She could", sentenceAfter: "two things inside it.", answer: "identify", studentAnswer: "contact", explanationEn: "Identify means recognise or name correctly.", explanationZh: "identify 是辨认出。" },
+      { sentenceBefore: "The school could", sentenceAfter: "Maya by phone.", answer: "contact", studentAnswer: "claim", explanationEn: "Contact someone means get in touch with them.", explanationZh: "contact 表示联系。" },
+      { sentenceBefore: "She checked her", sentenceAfter: "before asking for help.", answer: "belongings", studentAnswer: "description", explanationEn: "Belongings are personal things you have with you.", explanationZh: "belongings 是随身物品。" },
+      { sentenceBefore: "Maya could", sentenceAfter: "the wallet after answering questions.", answer: "claim", studentAnswer: "report", explanationEn: "Claim means ask for your own lost item back.", explanationZh: "claim 在这里是认领。" },
+      { sentenceBefore: "She put", sentenceAfter: "things in a zipped pocket.", answer: "valuable", studentAnswer: "owner", explanationEn: "Valuable describes things worth protecting.", explanationZh: "valuable 表示贵重的。" },
+      { sentenceBefore: "The assistant wrote a short", sentenceAfter: "about the case.", answer: "report", studentAnswer: "wallet", explanationEn: "A report is a written account of what happened.", explanationZh: "report 是记录情况的报告。" },
+      { sentenceBefore: "She gave a", sentenceAfter: "of the wallet's colour and star.", answer: "description", studentAnswer: "proof", explanationEn: "A description tells what an item looks like.", explanationZh: "description 是外观描述。" },
+      { sentenceBefore: "Naming the items inside gave", sentenceAfter: "of ownership.", answer: "proof", studentAnswer: "contact", explanationEn: "Proof is evidence supporting ownership.", explanationZh: "proof 是所有权的证明。" }
+    ],
+    corrections: [
+      { prompt: "Maya was the report of the wallet.", answer: "Maya was the owner of the wallet.", studentAnswer: "Maya was the report of the wallet.", explanationEn: "A person can be the owner of an item; a report is a written account.", explanationZh: "人是 owner；report 是报告。", tag: "Person or document" },
+      { prompt: "The wallet's colour was its proof.", answer: "The wallet's colour was part of its description.", studentAnswer: "The wallet's colour was its proof.", explanationEn: "Colour describes appearance; it does not alone prove ownership.", explanationZh: "颜色属于 description，单凭颜色不足以证明所有权。", tag: "Description or evidence" },
+      { prompt: "Maya contacted the wallet after answering questions.", answer: "Maya claimed the wallet after answering questions.", studentAnswer: "Maya contacted the wallet after answering questions.", explanationEn: "You claim a lost item; you contact a person.", explanationZh: "认领物品用 claim；联系他人用 contact。", tag: "Collocation" },
+      { prompt: "The assistant found the wallet in the bus station.", answer: "The wallet had been found in the library.", studentAnswer: "The assistant found the wallet in the bus station.", explanationEn: "The passage says someone found it in the library.", explanationZh: "原文说有人在图书馆找到钱包。", tag: "Reading evidence" },
+      { prompt: "Maya decided to leave valuable things on a table.", answer: "Maya decided to keep valuable things in a zipped pocket.", studentAnswer: "Maya decided to leave valuable things on a table.", explanationEn: "Her new plan was to use a zipped pocket.", explanationZh: "她决定把贵重物品放在带拉链的口袋里。", tag: "Reading evidence" }
+    ],
+    creativePrompt: "Use five words from today's list to describe returning a lost item to its owner.",
+    examples: [
+      { en: "I gave the assistant a description of my wallet.", zh: "我向工作人员描述了我的钱包。" },
+      { en: "The bus card was proof that I was the owner.", zh: "公交卡证明我是主人。" },
+      { en: "Please contact the office before you claim your belongings.", zh: "认领随身物品前，请先联系办公室。" }
+    ]
   }
 ];
 

@@ -1094,6 +1094,27 @@ Worksheet route:
 
 - /papers/052
 
+### v53 - At the Lost Property Office - 2026-12-25
+
+Paper id: 053
+
+Recorded words:
+
+1. wallet - 钱包
+2. owner - 主人；所有者
+3. identify - 认出；确认身份
+4. contact - 联系
+5. belongings - 随身物品
+6. claim - 认领；声称
+7. valuable - 贵重的；有价值的
+8. report - 报告；报失
+9. description - 描述
+10. proof - 证明；证据
+
+Worksheet route:
+
+- /papers/053
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.
