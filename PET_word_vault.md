@@ -1115,6 +1115,27 @@ Worksheet route:
 
 - /papers/053
 
+### v54 - Caring for a New Pet - 2026-12-27
+
+Paper id: 054
+
+Recorded words:
+
+1. animal - 动物
+2. adopt - 领养
+3. vet - 兽医
+4. cage - 笼子
+5. fur - 皮毛
+6. leash - 牵引绳
+7. puppy - 小狗
+8. kitten - 小猫
+9. gentle - 温柔的；轻柔的
+10. care - 照顾；关心
+
+Worksheet route:
+
+- /papers/054
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

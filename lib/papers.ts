@@ -3173,6 +3173,60 @@ export const papers: Paper[] = [
       { en: "The bus card was proof that I was the owner.", zh: "公交卡证明我是主人。" },
       { en: "Please contact the office before you claim your belongings.", zh: "认领随身物品前，请先联系办公室。" }
     ]
+  },
+  {
+    id: "054", version: "v54", date: "2026-12-27", topic: "Caring for a New Pet",
+    title: "English Daily Vocabulary: Caring for a New Pet",
+    words: [
+      { word: "animal", meaning: "动物", phonetic: "/ˈænɪməl/" },
+      { word: "adopt", meaning: "领养", phonetic: "/əˈdɑːpt/" },
+      { word: "vet", meaning: "兽医", phonetic: "/vet/" },
+      { word: "cage", meaning: "笼子", phonetic: "/keɪdʒ/" },
+      { word: "fur", meaning: "皮毛", phonetic: "/fɜːr/" },
+      { word: "leash", meaning: "牵引绳", phonetic: "/liːʃ/" },
+      { word: "puppy", meaning: "小狗", phonetic: "/ˈpʌpi/" },
+      { word: "kitten", meaning: "小猫", phonetic: "/ˈkɪtən/" },
+      { word: "gentle", meaning: "温柔的；轻柔的", phonetic: "/ˈdʒentəl/" },
+      { word: "care", meaning: "照顾；关心", phonetic: "/ker/" }
+    ],
+    reading: "On Saturday, Leo visited an animal centre with his mother. He wanted to adopt a pet, but first he learnt what each animal needed. A kitten with soft fur was sleeping in a large cage. Nearby, a lively puppy was playing with a toy. A worker explained that the puppy needed daily walks, gentle handling, and regular visits to a vet. Leo chose the puppy because his family had time to care for it. Before they left, the worker showed him how to attach a leash without pulling too hard. At home, Leo made a quiet place for the puppy to rest. He knew a pet was not just a new friend; it was a responsibility every day.",
+    questions: [
+      { question: "Where did Leo go on Saturday?", answer: "To an animal centre.", studentAnswer: "To a pet shop.", explanationEn: "The passage begins at an animal centre.", explanationZh: "短文开头说 Leo 去了动物中心。", tag: "Place" },
+      { question: "Which animal was sleeping in a cage?", answer: "A kitten.", studentAnswer: "A puppy.", explanationEn: "The kitten was asleep in the cage; the puppy was playing.", explanationZh: "在 cage 里睡觉的是 kitten，不是 puppy。", tag: "Detail" },
+      { question: "What did the worker say the puppy needed?", answer: "Daily walks, gentle handling, and regular vet visits.", studentAnswer: "Only a toy.", explanationEn: "The worker listed three ongoing needs, not just a toy.", explanationZh: "工作人员提到每天散步、温柔对待和定期看兽医。", tag: "List" },
+      { question: "Why did Leo choose the puppy?", answer: "His family had time to care for it.", studentAnswer: "Its fur was the softest.", explanationEn: "Leo chose it because his family could give it time and care.", explanationZh: "他家有时间照顾小狗，这是选择的原因。", tag: "Reason" },
+      { question: "What did Leo make at home?", answer: "A quiet place for the puppy to rest.", studentAnswer: "A new cage for the kitten.", explanationEn: "He prepared a resting place for the puppy.", explanationZh: "他在家给小狗准备了安静的休息处。", tag: "Sequence" }
+    ],
+    wordStudy: [
+      { word: "adopt", collocations: ["adopt a pet", "adopt a puppy", "adopt an animal"], similar: ["buy", "take home"], note: "Adopt means take responsibility for an animal and give it a home; buy focuses on paying for it." },
+      { word: "care", collocations: ["care for a pet", "take care of a kitten", "daily care"], similar: ["look after", "worry"], note: "Care for means look after; care about means feel that something matters." },
+      { word: "gentle", collocations: ["be gentle with animals", "a gentle touch", "gentle handling"], similar: ["kind", "soft"], note: "Gentle describes careful, soft behaviour; soft can describe fur or other textures." }
+    ],
+    blanks: [
+      { sentenceBefore: "Leo visited an", sentenceAfter: "centre with his mother.", answer: "animal", studentAnswer: "cage", explanationEn: "An animal centre looks after animals.", explanationZh: "animal centre 是动物中心。" },
+      { sentenceBefore: "He wanted to", sentenceAfter: "a pet and give it a home.", answer: "adopt", studentAnswer: "vet", explanationEn: "Adopt means take an animal home to care for it.", explanationZh: "adopt 是领养。" },
+      { sentenceBefore: "The puppy would need regular visits to a", sentenceAfter: ".", answer: "vet", studentAnswer: "leash", explanationEn: "A vet is a doctor for animals.", explanationZh: "vet 是兽医。" },
+      { sentenceBefore: "The kitten slept in a large", sentenceAfter: ".", answer: "cage", studentAnswer: "fur", explanationEn: "A cage is an enclosed space for an animal.", explanationZh: "cage 是笼子。" },
+      { sentenceBefore: "The kitten had soft", sentenceAfter: ".", answer: "fur", studentAnswer: "care", explanationEn: "Fur is the hair covering many animals.", explanationZh: "fur 是动物的皮毛。" },
+      { sentenceBefore: "Leo learnt how to attach a", sentenceAfter: "before walking the puppy.", answer: "leash", studentAnswer: "cage", explanationEn: "A leash helps someone walk a dog safely.", explanationZh: "leash 是牵引绳。" },
+      { sentenceBefore: "The lively", sentenceAfter: "played with a toy.", answer: "puppy", studentAnswer: "kitten", explanationEn: "The young dog was playing; the young cat was sleeping.", explanationZh: "玩玩具的是 puppy 小狗。" },
+      { sentenceBefore: "A", sentenceAfter: "was sleeping nearby.", answer: "kitten", studentAnswer: "puppy", explanationEn: "A kitten is a young cat.", explanationZh: "kitten 是小猫。" },
+      { sentenceBefore: "The worker asked Leo to be", sentenceAfter: "with the puppy.", answer: "gentle", studentAnswer: "fur", explanationEn: "Gentle means careful and not rough.", explanationZh: "gentle 表示温柔的。" },
+      { sentenceBefore: "His family had time to", sentenceAfter: "for a pet.", answer: "care", studentAnswer: "adopt", explanationEn: "Care for means look after.", explanationZh: "care for 表示照顾。" }
+    ],
+    corrections: [
+      { prompt: "Leo visited a vet centre to choose a pet.", answer: "Leo visited an animal centre to choose a pet.", studentAnswer: "Leo visited a vet centre to choose a pet.", explanationEn: "The place was an animal centre; a vet treats animals.", explanationZh: "地点是 animal centre；vet 是兽医。", tag: "Place or person" },
+      { prompt: "The puppy slept in the cage while the kitten played.", answer: "The kitten slept in the cage while the puppy played.", studentAnswer: "The puppy slept in the cage while the kitten played.", explanationEn: "The passage gives the opposite arrangement.", explanationZh: "睡觉的是 kitten，玩耍的是 puppy。", tag: "Reading evidence" },
+      { prompt: "Leo used a fur to walk the puppy.", answer: "Leo used a leash to walk the puppy.", studentAnswer: "Leo used a fur to walk the puppy.", explanationEn: "A leash is used for walking a dog; fur covers its body.", explanationZh: "遛狗用 leash；fur 是皮毛。", tag: "Meaning" },
+      { prompt: "Leo's family had no time to care for a pet.", answer: "Leo's family had time to care for a pet.", studentAnswer: "Leo's family had no time to care for a pet.", explanationEn: "Their available time was why Leo chose the puppy.", explanationZh: "家人有时间照顾宠物，所以 Leo 选择了小狗。", tag: "Reading evidence" },
+      { prompt: "Be gentle for the puppy.", answer: "Be gentle with the puppy.", studentAnswer: "Be gentle for the puppy.", explanationEn: "The usual pattern is be gentle with someone or something.", explanationZh: "固定搭配是 be gentle with。", tag: "Collocation" }
+    ],
+    creativePrompt: "Use five words from today's list to describe how you would care for a new pet.",
+    examples: [
+      { en: "We decided to adopt a puppy from an animal centre.", zh: "我们决定从动物中心领养一只小狗。" },
+      { en: "Be gentle with the kitten when you touch its fur.", zh: "摸小猫的皮毛时要轻柔。" },
+      { en: "A vet can help us learn how to care for the puppy.", zh: "兽医可以帮助我们学习如何照顾小狗。" }
+    ]
   }
 ];
 

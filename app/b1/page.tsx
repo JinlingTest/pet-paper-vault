@@ -55,7 +55,8 @@ const topicZh: Record<string, string> = {
   "050": "陶艺课",
   "051": "机场安检",
   "052": "渡轮旅行",
-  "053": "失物招领处"
+  "053": "失物招领处",
+  "054": "照顾新宠物"
 };
 
 export const metadata = {
