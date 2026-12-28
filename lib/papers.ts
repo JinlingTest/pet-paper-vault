@@ -3227,6 +3227,60 @@ export const papers: Paper[] = [
       { en: "Be gentle with the kitten when you touch its fur.", zh: "摸小猫的皮毛时要轻柔。" },
       { en: "A vet can help us learn how to care for the puppy.", zh: "兽医可以帮助我们学习如何照顾小狗。" }
     ]
+  },
+  {
+    id: "055", version: "v55", date: "2026-12-28", topic: "Welcoming a New Classmate",
+    title: "English Daily Vocabulary: Welcoming a New Classmate",
+    words: [
+      { word: "classmate", meaning: "同班同学", phonetic: "/ˈklæsmeɪt/" },
+      { word: "introduce", meaning: "介绍", phonetic: "/ˌɪntrəˈduːs/" },
+      { word: "welcome", meaning: "欢迎", phonetic: "/ˈwelkəm/" },
+      { word: "shy", meaning: "害羞的", phonetic: "/ʃaɪ/" },
+      { word: "confident", meaning: "自信的", phonetic: "/ˈkɑːnfɪdənt/" },
+      { word: "partner", meaning: "搭档", phonetic: "/ˈpɑːrtnər/" },
+      { word: "invite", meaning: "邀请", phonetic: "/ɪnˈvaɪt/" },
+      { word: "include", meaning: "把……包括在内", phonetic: "/ɪnˈkluːd/" },
+      { word: "friendly", meaning: "友好的", phonetic: "/ˈfrendli/" },
+      { word: "friendship", meaning: "友谊", phonetic: "/ˈfrendʃɪp/" }
+    ],
+    reading: "A new classmate called Omar joined Lily's class on Monday. Their teacher asked Lily to introduce herself and show him the classroom. Omar seemed shy and spoke very quietly. Lily gave him a friendly welcome and asked him to be her partner in a science activity. At lunch, she invited him to sit with her group. One student was making plans for a game, so Lily reminded the group to include Omar too. He smiled and offered an idea for the game. By Friday, Omar felt more confident about speaking in class. Lily was glad that one small invitation had helped a new friendship begin.",
+    questions: [
+      { question: "Who joined Lily's class on Monday?", answer: "Omar.", studentAnswer: "A new teacher.", explanationEn: "Omar was the new classmate.", explanationZh: "周一加入班级的新同学是 Omar。", tag: "People" },
+      { question: "How did Omar seem at first?", answer: "Shy; he spoke very quietly.", studentAnswer: "Very confident and loud.", explanationEn: "The passage says he was shy and quiet.", explanationZh: "起初他很 shy，说话很轻。", tag: "Character" },
+      { question: "What did Lily ask Omar to do in science?", answer: "Be her partner.", studentAnswer: "Work alone.", explanationEn: "She invited him to be her science partner.", explanationZh: "Lily 请他做科学活动的 partner。", tag: "Detail" },
+      { question: "What did Lily remind the group to do?", answer: "Include Omar in the game.", studentAnswer: "Leave Omar out of the game.", explanationEn: "Lily wanted the group to include him.", explanationZh: "Lily 提醒大家也让 Omar 参加游戏。", tag: "Action" },
+      { question: "How did Omar feel by Friday?", answer: "More confident about speaking in class.", studentAnswer: "Too shy to come to school.", explanationEn: "He became more confident during the week.", explanationZh: "到周五，他在课堂发言时更有信心。", tag: "Change" }
+    ],
+    wordStudy: [
+      { word: "invite", collocations: ["invite someone to lunch", "invite a friend to play", "invite someone to join"], similar: ["ask", "include"], note: "Invite means ask someone to come or take part; include means make sure they are part of the group." },
+      { word: "confident", collocations: ["feel confident", "be confident about speaking", "become more confident"], similar: ["sure", "shy"], note: "Confident means believing you can do something; shy means uneasy with other people." },
+      { word: "friendship", collocations: ["begin a friendship", "a close friendship", "build a friendship"], similar: ["friend", "relationship"], note: "Friendship names the relationship; a friend is a person." }
+    ],
+    blanks: [
+      { sentenceBefore: "Omar was a new", sentenceAfter: "in Lily's class.", answer: "classmate", studentAnswer: "friendship", explanationEn: "A classmate is a student in the same class.", explanationZh: "classmate 是同班同学。" },
+      { sentenceBefore: "The teacher asked Lily to", sentenceAfter: "herself.", answer: "introduce", studentAnswer: "include", explanationEn: "Introduce yourself means tell someone who you are.", explanationZh: "introduce yourself 是自我介绍。" },
+      { sentenceBefore: "Lily gave Omar a warm", sentenceAfter: ".", answer: "welcome", studentAnswer: "partner", explanationEn: "A welcome is a friendly greeting.", explanationZh: "welcome 是欢迎。" },
+      { sentenceBefore: "Omar was", sentenceAfter: "and spoke quietly at first.", answer: "shy", studentAnswer: "confident", explanationEn: "Shy describes his early quiet behaviour.", explanationZh: "一开始 Omar 很害羞。" },
+      { sentenceBefore: "By Friday, Omar felt more", sentenceAfter: ".", answer: "confident", studentAnswer: "shy", explanationEn: "He felt more able to speak in class.", explanationZh: "周五他更自信了。" },
+      { sentenceBefore: "Omar became Lily's science", sentenceAfter: ".", answer: "partner", studentAnswer: "classmate", explanationEn: "A partner works with you on an activity.", explanationZh: "partner 是活动搭档。" },
+      { sentenceBefore: "Lily decided to", sentenceAfter: "Omar to sit with her group.", answer: "invite", studentAnswer: "friendship", explanationEn: "Invite someone to do something is the right pattern.", explanationZh: "invite someone to do something 表示邀请。" },
+      { sentenceBefore: "The group should", sentenceAfter: "Omar in its game.", answer: "include", studentAnswer: "introduce", explanationEn: "Include means make him part of the game.", explanationZh: "include 是把他也纳入游戏。" },
+      { sentenceBefore: "Lily gave Omar a", sentenceAfter: "smile.", answer: "friendly", studentAnswer: "friendship", explanationEn: "Friendly is an adjective describing the smile.", explanationZh: "friendly 是形容词，修饰 smile。" },
+      { sentenceBefore: "Their new", sentenceAfter: "began with a small invitation.", answer: "friendship", studentAnswer: "friendly", explanationEn: "Friendship is a noun naming the relationship.", explanationZh: "friendship 是名词，表示友谊。" }
+    ],
+    corrections: [
+      { prompt: "Omar was a new friendship in Lily's class.", answer: "Omar was a new classmate in Lily's class.", studentAnswer: "Omar was a new friendship in Lily's class.", explanationEn: "A classmate is a person; friendship is a relationship.", explanationZh: "classmate 指人；friendship 指关系。", tag: "Person or relationship" },
+      { prompt: "Lily invited Omar sit with her group.", answer: "Lily invited Omar to sit with her group.", studentAnswer: "Lily invited Omar sit with her group.", explanationEn: "Use invite someone to do something.", explanationZh: "搭配是 invite someone to do something。", tag: "Grammar" },
+      { prompt: "Omar was confident and loud on his first day.", answer: "Omar was shy and quiet on his first day.", studentAnswer: "Omar was confident and loud on his first day.", explanationEn: "He became more confident later, not on day one.", explanationZh: "第一天他害羞安静，后来才更自信。", tag: "Reading evidence" },
+      { prompt: "Lily asked the group to leave Omar out.", answer: "Lily asked the group to include Omar.", studentAnswer: "Lily asked the group to leave Omar out.", explanationEn: "She wanted Omar to join the game.", explanationZh: "Lily 希望大家让 Omar 一起玩。", tag: "Reading evidence" },
+      { prompt: "Lily gave Omar a friendship smile.", answer: "Lily gave Omar a friendly smile.", studentAnswer: "Lily gave Omar a friendship smile.", explanationEn: "Friendly is the adjective before smile; friendship is a noun.", explanationZh: "修饰 smile 要用形容词 friendly。", tag: "Word form" }
+    ],
+    creativePrompt: "Use five words from today's list to describe welcoming a new classmate.",
+    examples: [
+      { en: "I introduced myself to our new classmate.", zh: "我向新同学做了自我介绍。" },
+      { en: "We invited her to be our partner in the game.", zh: "我们邀请她做游戏搭档。" },
+      { en: "A friendly welcome can begin a friendship.", zh: "友好的欢迎可以开启一段友谊。" }
+    ]
   }
 ];
 

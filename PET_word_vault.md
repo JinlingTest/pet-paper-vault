@@ -1136,6 +1136,27 @@ Worksheet route:
 
 - /papers/054
 
+### v55 - Welcoming a New Classmate - 2026-12-28
+
+Paper id: 055
+
+Recorded words:
+
+1. classmate - 同班同学
+2. introduce - 介绍
+3. welcome - 欢迎
+4. shy - 害羞的
+5. confident - 自信的
+6. partner - 搭档
+7. invite - 邀请
+8. include - 把……包括在内
+9. friendly - 友好的
+10. friendship - 友谊
+
+Worksheet route:
+
+- /papers/055
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.
