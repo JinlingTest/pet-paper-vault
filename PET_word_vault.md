@@ -1157,6 +1157,27 @@ Worksheet route:
 
 - /papers/055
 
+### v56 - Staying Safe Online - 2026-12-29
+
+Paper id: 056
+
+Recorded words:
+
+1. password - 密码
+2. account - 账户
+3. privacy - 隐私
+4. link - 链接
+5. click - 点击
+6. stranger - 陌生人
+7. personal - 个人的；私人的
+8. share - 分享
+9. secure - 安全的；保护好
+10. information - 信息
+
+Worksheet route:
+
+- /papers/056
+
 ## Unused Word Vault
 
 Use 10 new words each day. Prefer one topic per worksheet.

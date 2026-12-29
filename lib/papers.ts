@@ -3281,6 +3281,60 @@ export const papers: Paper[] = [
       { en: "We invited her to be our partner in the game.", zh: "我们邀请她做游戏搭档。" },
       { en: "A friendly welcome can begin a friendship.", zh: "友好的欢迎可以开启一段友谊。" }
     ]
+  },
+  {
+    id: "056", version: "v56", date: "2026-12-29", topic: "Staying Safe Online",
+    title: "English Daily Vocabulary: Staying Safe Online",
+    words: [
+      { word: "password", meaning: "密码", phonetic: "/ˈpæswɜːrd/" },
+      { word: "account", meaning: "账户", phonetic: "/əˈkaʊnt/" },
+      { word: "privacy", meaning: "隐私", phonetic: "/ˈpraɪvəsi/" },
+      { word: "link", meaning: "链接", phonetic: "/lɪŋk/" },
+      { word: "click", meaning: "点击", phonetic: "/klɪk/" },
+      { word: "stranger", meaning: "陌生人", phonetic: "/ˈstreɪndʒər/" },
+      { word: "personal", meaning: "个人的；私人的", phonetic: "/ˈpɜːrsənəl/" },
+      { word: "share", meaning: "分享", phonetic: "/ʃer/" },
+      { word: "secure", meaning: "安全的；保护好", phonetic: "/sɪˈkjʊr/" },
+      { word: "information", meaning: "信息", phonetic: "/ˌɪnfərˈmeɪʃən/" }
+    ],
+    reading: "During a computer lesson, Maya learnt how to keep her school account secure. Her teacher reminded the class not to share a password with friends. Later, Maya saw a message from a stranger asking for personal information. It included a link and said she should click it quickly to win a prize. Maya did not open the link or reply. Instead, she told her teacher. The teacher explained that privacy matters online and that a surprising message should be checked with a trusted adult. Together they reported the message and changed the account settings. Maya felt pleased that she had stopped to think before acting.",
+    questions: [
+      { question: "What did Maya learn to keep secure?", answer: "Her school account.", studentAnswer: "Her lunch box.", explanationEn: "The lesson was about keeping a school account secure.", explanationZh: "课堂讨论的是保护学校 account。", tag: "Main idea" },
+      { question: "What should students not share with friends?", answer: "A password.", studentAnswer: "A school book.", explanationEn: "The teacher specifically warned against sharing passwords.", explanationZh: "老师提醒大家不要分享 password。", tag: "Detail" },
+      { question: "Who sent Maya the message?", answer: "A stranger.", studentAnswer: "Her teacher.", explanationEn: "The message came from a stranger, not a trusted adult.", explanationZh: "消息来自陌生人 stranger。", tag: "People" },
+      { question: "Did Maya click the link?", answer: "No. She told her teacher instead.", studentAnswer: "Yes, she clicked it immediately.", explanationEn: "Maya neither opened the link nor replied.", explanationZh: "她没有点击 link，也没有回复，而是告诉老师。", tag: "Action" },
+      { question: "What did they do after speaking to the teacher?", answer: "They reported the message and changed the account settings.", studentAnswer: "They sent the stranger more information.", explanationEn: "They reported it and changed settings together.", explanationZh: "他们一起举报消息并修改账户设置。", tag: "Sequence" }
+    ],
+    wordStudy: [
+      { word: "share", collocations: ["share a photo", "share information", "share a password"], similar: ["send", "keep private"], note: "Share means let others have or see something. A password should be kept private, not shared." },
+      { word: "personal", collocations: ["personal information", "personal details", "personal account"], similar: ["private", "public"], note: "Personal information concerns a particular person; public information is meant for everyone." },
+      { word: "secure", collocations: ["keep an account secure", "secure password", "secure website"], similar: ["safe", "protected"], note: "Secure means protected from unwanted access. Safe is broader and can describe people, places, or actions." }
+    ],
+    blanks: [
+      { sentenceBefore: "Do not tell anyone your", sentenceAfter: ".", answer: "password", studentAnswer: "link", explanationEn: "A password is the secret used to access an account.", explanationZh: "password 是账户密码。" },
+      { sentenceBefore: "Maya used her school", sentenceAfter: "in the computer lesson.", answer: "account", studentAnswer: "stranger", explanationEn: "An account is a user's online space or login.", explanationZh: "account 是账户。" },
+      { sentenceBefore: "The teacher said online", sentenceAfter: "matters.", answer: "privacy", studentAnswer: "click", explanationEn: "Privacy means control over personal information.", explanationZh: "privacy 是隐私。" },
+      { sentenceBefore: "The strange message contained a", sentenceAfter: ".", answer: "link", studentAnswer: "password", explanationEn: "A link can take you to another page.", explanationZh: "link 是链接。" },
+      { sentenceBefore: "Maya chose not to", sentenceAfter: "the link.", answer: "click", studentAnswer: "share", explanationEn: "Click means select a link or button.", explanationZh: "click 是点击。" },
+      { sentenceBefore: "The message came from a", sentenceAfter: ".", answer: "stranger", studentAnswer: "account", explanationEn: "A stranger is someone Maya did not know.", explanationZh: "stranger 是陌生人。" },
+      { sentenceBefore: "She did not give out", sentenceAfter: "details.", answer: "personal", studentAnswer: "secure", explanationEn: "Personal details are about an individual.", explanationZh: "personal details 是个人资料。" },
+      { sentenceBefore: "Students should not", sentenceAfter: "their passwords.", answer: "share", studentAnswer: "secure", explanationEn: "Share means let another person know it.", explanationZh: "share 表示分享；密码不应随意分享。" },
+      { sentenceBefore: "The class learnt to keep accounts", sentenceAfter: ".", answer: "secure", studentAnswer: "personal", explanationEn: "Keep an account secure means protect it.", explanationZh: "keep an account secure 表示保护账户安全。" },
+      { sentenceBefore: "The stranger asked for personal", sentenceAfter: ".", answer: "information", studentAnswer: "privacy", explanationEn: "Information means facts or details.", explanationZh: "information 是信息。" }
+    ],
+    corrections: [
+      { prompt: "Maya shared her password with the stranger.", answer: "Maya did not share her password with the stranger.", studentAnswer: "Maya shared her password with the stranger.", explanationEn: "The teacher warned against sharing passwords, and Maya did not reply.", explanationZh: "老师提醒不要分享密码；Maya 也没有回复。", tag: "Reading evidence" },
+      { prompt: "Maya clicked the link to win a prize.", answer: "Maya did not click the link.", studentAnswer: "Maya clicked the link to win a prize.", explanationEn: "She stopped and spoke to her teacher instead.", explanationZh: "她没有点击链接，而是告诉老师。", tag: "Reading evidence" },
+      { prompt: "The message came from her teacher.", answer: "The message came from a stranger.", studentAnswer: "The message came from her teacher.", explanationEn: "The sender was a stranger.", explanationZh: "发消息的是 stranger 陌生人。", tag: "Reading evidence" },
+      { prompt: "Keep your account privacy.", answer: "Keep your account secure.", studentAnswer: "Keep your account privacy.", explanationEn: "Secure is an adjective; privacy is a noun.", explanationZh: "这里要用形容词 secure；privacy 是名词。", tag: "Word form" },
+      { prompt: "The stranger asked for person information.", answer: "The stranger asked for personal information.", studentAnswer: "The stranger asked for person information.", explanationEn: "Personal is the adjective before information.", explanationZh: "修饰 information 要用 personal。", tag: "Word form" }
+    ],
+    creativePrompt: "Use five words from today's list to explain what you would do with a surprising online message.",
+    examples: [
+      { en: "I keep my account secure with a private password.", zh: "我用不公开的密码保护账户。" },
+      { en: "I did not click the link from a stranger.", zh: "我没有点击陌生人发来的链接。" },
+      { en: "I asked a trusted adult before sharing personal information.", zh: "分享个人信息前，我先问了信任的大人。" }
+    ]
   }
 ];
 
